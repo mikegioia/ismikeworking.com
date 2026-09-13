@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { baselineRule } from '../src/engine/rules/baseline';
-import { schoolRule } from '../src/engine/rules/school';
+import { schoolRule, SCHOOL_REASONS } from '../src/engine/rules/school';
 import { combine } from '../src/engine/combine';
 import { nyTimeToMs } from '../src/lib/time';
 import { makeBrief } from './helpers';
@@ -53,10 +53,10 @@ describe('baselineRule', () => {
 describe('schoolRule', () => {
   const brief = makeBrief('2026-03-10', { inSchoolTerm: true, schoolDay: true }); // a Tuesday
 
-  it('teaching hours are a hard no-ish', () => {
+  it('teaching hours are a plain No', () => {
     const a = combine(schoolRule(brief), nyTimeToMs('2026-03-10', 10, 0));
-    expect(a.score).toBe(-80);
-    expect(a.verdict.text).toBe('NO WAY');
+    expect(a.score).toBe(-40);
+    expect(a.verdict.text).toBe('No');
   });
 
   it('emits only the teaching signal — no evening signal', () => {
@@ -65,5 +65,42 @@ describe('schoolRule', () => {
 
   it('emits nothing when not a school day', () => {
     expect(schoolRule(makeBrief('2026-08-07'))).toHaveLength(0);
+  });
+
+  describe('rotating reason', () => {
+    const reasonFor = (date: string) =>
+      schoolRule(makeBrief(date, { inSchoolTerm: true, schoolDay: true }))[0].reason;
+
+    it('draws from the pool and every entry starts with "Mike is at school"', () => {
+      expect(SCHOOL_REASONS.length).toBeGreaterThanOrEqual(7);
+      for (const r of SCHOOL_REASONS) expect(r).toMatch(/^Mike is at school .+\.$/);
+      expect(SCHOOL_REASONS).toContain(reasonFor('2026-03-10'));
+    });
+
+    it('is deterministic for a given date', () => {
+      expect(reasonFor('2026-03-10')).toBe(reasonFor('2026-03-10'));
+    });
+
+    it('changes from one school day to the next', () => {
+      const week = ['2026-03-09', '2026-03-10', '2026-03-11', '2026-03-12', '2026-03-13'];
+      const reasons = week.map(reasonFor);
+      expect(new Set(reasons).size).toBe(week.length);
+    });
+
+    it('does not lock a weekday to one message across weeks', () => {
+      // Pool size is coprime with 7, so the same weekday cycles through the pool.
+      const mondays = ['2026-03-09', '2026-03-16', '2026-03-23', '2026-03-30'];
+      expect(new Set(mondays.map(reasonFor)).size).toBeGreaterThan(1);
+    });
+
+    it('cycles through the whole pool over consecutive days', () => {
+      const seen = new Set<string>();
+      const start = new Date('2026-01-05T12:00:00Z');
+      for (let i = 0; i < SCHOOL_REASONS.length; i++) {
+        const d = new Date(start.getTime() + i * 86_400_000).toISOString().slice(0, 10);
+        seen.add(reasonFor(d));
+      }
+      expect(seen.size).toBe(SCHOOL_REASONS.length);
+    });
   });
 });

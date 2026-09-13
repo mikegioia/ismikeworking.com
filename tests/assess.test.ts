@@ -47,9 +47,35 @@ describe('assess — full-engine scenarios', () => {
   it('school day: teaching dominates the day-level verdict', () => {
     const D = '2026-03-10'; // term-time Tuesday
     const brief = makeBrief(D, { inSchoolTerm: true, schoolDay: true });
-    expect(assess(brief, nyTimeToMs(D, 14, 0)).verdict.text).toBe('NO WAY'); // teaching -80
+    const a = assess(brief, nyTimeToMs(D, 14, 0));
+    expect(a.verdict.text).toBe('No'); // teaching -40
+    expect(a.headline).toMatch(/^Mike is at school /);
     // Off-hours instants carry no signals now — the engine shrugs.
     expect(assess(brief, nyTimeToMs(D, 20, 0)).verdict.text).toBe('Hmm… maybe?');
+  });
+
+  it('school day + Liverpool in the CL: NO WAY, headline names both', () => {
+    const D = '2026-09-09'; // term-time Wednesday
+    const brief = makeBrief(D, {
+      inSchoolTerm: true,
+      schoolDay: true,
+      matches: [{ ...lfcMatch(D, 15), competition: 'CL', away: 'Real Madrid' }],
+    });
+    const a = assess(brief, nyTimeToMs(D, 12, 0));
+    expect(a.verdict.text).toBe('NO WAY'); // -40 teaching + -60 lfc-today
+    expect(a.headline).toBe('Mike is at school AND Liverpool are playing in the CL.');
+  });
+
+  it('school day + Liverpool in the PL: headline drops the competition', () => {
+    const D = '2026-09-09';
+    const brief = makeBrief(D, {
+      inSchoolTerm: true,
+      schoolDay: true,
+      matches: [lfcMatch(D, 15)],
+    });
+    const a = assess(brief, nyTimeToMs(D, 12, 0));
+    expect(a.verdict.text).toBe('NO WAY'); // -40 + -60 + -10
+    expect(a.headline).toBe('Mike is at school AND Liverpool are playing.');
   });
 
   it('plain summer Tuesday: Yes at the day anchor; off-hours are signal-free', () => {

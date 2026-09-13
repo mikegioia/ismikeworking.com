@@ -12,6 +12,19 @@ const COMP_NAMES = {
   CUP: 'Cup',
 } as const;
 
+const COMP_SHORT = { PL: 'PL', CL: 'CL', EL: 'EL', CUP: 'Cup' } as const;
+
+/**
+ * Day-level matchday copy. On a school day the matchday signal outweighs
+ * teaching, so it carries the headline and names both; the league is stated
+ * only when it is not the Premier League.
+ */
+function matchdayReason(m: Match, opponent: string, brief: DayBrief): string {
+  if (!brief.schoolDay) return `Liverpool play ${opponent} today — the whole day orbits kickoff.`;
+  const where = m.competition === 'PL' ? '' : ` in the ${COMP_SHORT[m.competition]}`;
+  return `Mike is at school AND Liverpool are playing${where}.`;
+}
+
 function matchWindow(m: Match, brief: DayBrief): { window: TimeWindow; confidence: number } {
   if (m.kickoffMs === null) {
     return { window: { startMs: brief.dayStartMs, endMs: brief.dayEndMs }, confidence: 0.7 };
@@ -58,7 +71,7 @@ export const footballRule: Rule = (brief) => {
         weight: -60,
         confidence,
         window: allDay,
-        reason: `Liverpool play ${opponent} today — the whole day orbits kickoff.`,
+        reason: matchdayReason(m, opponent, brief),
       });
     } else if (m.isFinal) {
       signals.push({

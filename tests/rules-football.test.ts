@@ -42,6 +42,27 @@ describe('footballRule', () => {
     expect(a.score).toBe(-70); // -60 lfc-today + -10 pl-matchday
   });
 
+  it('Liverpool matchday on a school day composes the school + Liverpool line', () => {
+    const S = '2026-09-09'; // term-time Wednesday
+    const school = { inSchoolTerm: true, schoolDay: true };
+    const cl = makeBrief(S, { ...school, matches: [match({
+      home: 'Liverpool', away: 'Real Madrid', competition: 'CL', kickoffMs: nyTimeToMs(S, 15, 0),
+    })] });
+    expect(footballRule(cl).find((s) => s.id === 'lfc-today')!.reason)
+      .toBe('Mike is at school AND Liverpool are playing in the CL.');
+
+    const pl = makeBrief(S, { ...school, matches: [match({
+      home: 'Everton', away: 'Liverpool', kickoffMs: nyTimeToMs(S, 15, 0),
+    })] });
+    expect(footballRule(pl).find((s) => s.id === 'lfc-today')!.reason)
+      .toBe('Mike is at school AND Liverpool are playing.');
+
+    // Not a school day: the usual matchday copy.
+    const sat = makeBrief(D, { matches: [match({ home: 'Liverpool', away: 'Everton' })] });
+    expect(footballRule(sat).find((s) => s.id === 'lfc-today')!.reason)
+      .toContain('the whole day orbits kickoff');
+  });
+
   it('Liverpool in a final pins NO WAY all day', () => {
     const brief = makeBrief(D, {
       matches: [match({ competition: 'CL', home: 'Liverpool', away: 'Real Madrid', isFinal: true, isKnockout: true })],
