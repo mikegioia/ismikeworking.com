@@ -2721,6 +2721,34 @@
           "reason": "It's a Premier League matchday."
         }
       ]
+    },
+    "2026-11-28": {
+      "verdict": {
+        "text": "No",
+        "level": 4
+      },
+      "score": -25,
+      "headline": "Manchester United v Brentford is on and Mike is watching.",
+      "signals": [
+        {
+          "id": "weekend-baseline",
+          "label": "Weekend",
+          "contribution": 10,
+          "reason": "It's the weekend — anything can happen."
+        },
+        {
+          "id": "big-team",
+          "label": "Manchester United are playing",
+          "contribution": -25,
+          "reason": "Manchester United v Brentford is on and Mike is watching."
+        },
+        {
+          "id": "pl-matchday",
+          "label": "Premier League matchday",
+          "contribution": -10,
+          "reason": "It's a Premier League matchday."
+        }
+      ]
     }
   }
 }
