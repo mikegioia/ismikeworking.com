@@ -2749,6 +2749,40 @@
           "reason": "It's a Premier League matchday."
         }
       ]
+    },
+    "2026-11-29": {
+      "verdict": {
+        "text": "NO WAY",
+        "level": 6
+      },
+      "score": -100,
+      "headline": "Liverpool play Everton today — the whole day orbits kickoff.",
+      "signals": [
+        {
+          "id": "weekend-baseline",
+          "label": "Weekend",
+          "contribution": 10,
+          "reason": "It's the weekend — anything can happen."
+        },
+        {
+          "id": "big-v-big",
+          "label": "Arsenal v Manchester City",
+          "contribution": -40,
+          "reason": "Arsenal v Manchester City — Mike is definitely watching that."
+        },
+        {
+          "id": "lfc-today",
+          "label": "Liverpool matchday",
+          "contribution": -60,
+          "reason": "Liverpool play Everton today — the whole day orbits kickoff."
+        },
+        {
+          "id": "pl-matchday",
+          "label": "Premier League matchday",
+          "contribution": -10,
+          "reason": "It's a Premier League matchday."
+        }
+      ]
     }
   }
 }
