@@ -2893,6 +2893,40 @@
           "reason": "It's a Premier League matchday."
         }
       ]
+    },
+    "2026-12-06": {
+      "verdict": {
+        "text": "Hmm… maybe?",
+        "level": 3
+      },
+      "score": -5,
+      "headline": "Tottenham Hotspur v Arsenal — Mike is definitely watching that.",
+      "signals": [
+        {
+          "id": "weekend-baseline",
+          "label": "Weekend",
+          "contribution": 10,
+          "reason": "It's the weekend — anything can happen."
+        },
+        {
+          "id": "big-v-big",
+          "label": "Tottenham Hotspur v Arsenal",
+          "contribution": -40,
+          "reason": "Tottenham Hotspur v Arsenal — Mike is definitely watching that."
+        },
+        {
+          "id": "pl-matchday",
+          "label": "Premier League matchday",
+          "contribution": -10,
+          "reason": "It's a Premier League matchday."
+        },
+        {
+          "id": "bad-weather",
+          "label": "Miserable weather",
+          "contribution": 35,
+          "reason": "It's miserable out — perfect coding weather."
+        }
+      ]
     }
   }
 }
