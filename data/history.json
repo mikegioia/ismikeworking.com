@@ -2943,6 +2943,34 @@
           "reason": "Mike is at school molding young minds."
         }
       ]
+    },
+    "2026-12-08": {
+      "verdict": {
+        "text": "Yes.",
+        "level": 1
+      },
+      "score": 115,
+      "headline": "Immaculate Conception — a day off from teaching, so Mike is absolutely at his desk.",
+      "signals": [
+        {
+          "id": "no-school-project-day",
+          "label": "No school today",
+          "contribution": 35,
+          "reason": "No school today — a full project day at the desk."
+        },
+        {
+          "id": "weekday",
+          "label": "Weekday",
+          "contribution": 20,
+          "reason": "It's a weekday and Mike is on the clock."
+        },
+        {
+          "id": "holy-day-off",
+          "label": "Immaculate Conception (no school)",
+          "contribution": 60,
+          "reason": "Immaculate Conception — a day off from teaching, so Mike is absolutely at his desk."
+        }
+      ]
     }
   }
 }
