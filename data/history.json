@@ -3025,6 +3025,46 @@
           "reason": "Mike is at school molding young minds."
         }
       ]
+    },
+    "2026-12-12": {
+      "verdict": {
+        "text": "NO WAY",
+        "level": 6
+      },
+      "score": -195,
+      "headline": "Liverpool are playing Leeds United RIGHT NOW. Put it on!",
+      "signals": [
+        {
+          "id": "weekend-baseline",
+          "label": "Weekend",
+          "contribution": 10,
+          "reason": "It's the weekend — anything can happen."
+        },
+        {
+          "id": "lfc-live",
+          "label": "Liverpool are playing",
+          "contribution": -95,
+          "reason": "Liverpool are playing Leeds United RIGHT NOW. Put it on!"
+        },
+        {
+          "id": "lfc-today",
+          "label": "Liverpool matchday",
+          "contribution": -60,
+          "reason": "Liverpool play Leeds United today — the whole day orbits kickoff."
+        },
+        {
+          "id": "big-v-big",
+          "label": "Manchester City v Chelsea",
+          "contribution": -40,
+          "reason": "Manchester City v Chelsea — Mike is definitely watching that."
+        },
+        {
+          "id": "pl-matchday",
+          "label": "Premier League matchday",
+          "contribution": -10,
+          "reason": "It's a Premier League matchday."
+        }
+      ]
     }
   }
 }
