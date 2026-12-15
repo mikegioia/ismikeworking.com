@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "highF": 53,
-    "precipProb": 2
-  },
-  {
     "date": "2026-12-14",
     "highF": 62,
     "precipProb": 100
@@ -12,26 +7,31 @@
   {
     "date": "2026-12-15",
     "highF": 63,
-    "precipProb": 80
+    "precipProb": 97
   },
   {
     "date": "2026-12-16",
-    "highF": 47,
-    "precipProb": 80
+    "highF": 45,
+    "precipProb": 36
   },
   {
     "date": "2026-12-17",
     "highF": 42,
-    "precipProb": 3
+    "precipProb": 2
   },
   {
     "date": "2026-12-18",
-    "highF": 44,
-    "precipProb": 8
+    "highF": 43,
+    "precipProb": 6
   },
   {
     "date": "2026-12-19",
-    "highF": 44,
-    "precipProb": 0
+    "highF": 41,
+    "precipProb": 1
+  },
+  {
+    "date": "2026-12-20",
+    "highF": 43,
+    "precipProb": 7
   }
 ]
