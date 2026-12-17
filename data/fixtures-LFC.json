@@ -1,12 +1,12 @@
 [
   {
-    "competition": "CUP",
-    "date": "2026-12-16",
-    "kickoffUtc": "2026-12-16T20:00:00Z",
+    "competition": "PL",
+    "date": "2026-12-19",
+    "kickoffUtc": "2026-12-19T17:30:00Z",
     "home": "Liverpool",
-    "away": "Bournemouth",
-    "round": "125",
+    "away": "Tottenham Hotspur",
+    "round": "16",
     "isFinal": false,
-    "isKnockout": true
+    "isKnockout": false
   }
 ]
