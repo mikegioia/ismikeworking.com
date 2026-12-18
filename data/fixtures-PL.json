@@ -63,8 +63,8 @@
     "competition": "PL",
     "date": "2026-08-23",
     "kickoffUtc": "2026-08-23T13:00:00Z",
-    "home": "Manchester City",
-    "away": "Bournemouth",
+    "home": "Brighton and Hove Albion",
+    "away": "Aston Villa",
     "round": "1",
     "isFinal": false,
     "isKnockout": false
@@ -73,8 +73,8 @@
     "competition": "PL",
     "date": "2026-08-23",
     "kickoffUtc": "2026-08-23T13:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Aston Villa",
+    "home": "Manchester City",
+    "away": "Bournemouth",
     "round": "1",
     "isFinal": false,
     "isKnockout": false
@@ -112,16 +112,6 @@
   {
     "competition": "PL",
     "date": "2026-08-29",
-    "kickoffUtc": "2026-08-29T14:00:00Z",
-    "home": "Bournemouth",
-    "away": "Everton",
-    "round": "2",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-08-29",
     "kickoffUtc": "2026-08-29T11:30:00Z",
     "home": "Liverpool",
     "away": "Nottingham Forest",
@@ -132,9 +122,9 @@
   {
     "competition": "PL",
     "date": "2026-08-29",
-    "kickoffUtc": "2026-08-29T16:30:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Newcastle United",
+    "kickoffUtc": "2026-08-29T14:00:00Z",
+    "home": "Bournemouth",
+    "away": "Everton",
     "round": "2",
     "isFinal": false,
     "isKnockout": false
@@ -151,10 +141,10 @@
   },
   {
     "competition": "PL",
-    "date": "2026-08-30",
-    "kickoffUtc": "2026-08-30T15:30:00Z",
-    "home": "Manchester United",
-    "away": "Ipswich Town",
+    "date": "2026-08-29",
+    "kickoffUtc": "2026-08-29T16:30:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Newcastle United",
     "round": "2",
     "isFinal": false,
     "isKnockout": false
@@ -185,6 +175,16 @@
     "kickoffUtc": "2026-08-30T13:00:00Z",
     "home": "Sunderland",
     "away": "Fulham",
+    "round": "2",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-08-30",
+    "kickoffUtc": "2026-08-30T15:30:00Z",
+    "home": "Manchester United",
+    "away": "Ipswich Town",
     "round": "2",
     "isFinal": false,
     "isKnockout": false
@@ -223,6 +223,26 @@
     "competition": "PL",
     "date": "2026-09-05",
     "kickoffUtc": "2026-09-05T14:00:00Z",
+    "home": "Brentford",
+    "away": "Sunderland",
+    "round": "3",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-09-05",
+    "kickoffUtc": "2026-09-05T14:00:00Z",
+    "home": "Brighton and Hove Albion",
+    "away": "Leeds United",
+    "round": "3",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-09-05",
+    "kickoffUtc": "2026-09-05T14:00:00Z",
     "home": "Fulham",
     "away": "Crystal Palace",
     "round": "3",
@@ -243,18 +263,8 @@
     "competition": "PL",
     "date": "2026-09-05",
     "kickoffUtc": "2026-09-05T14:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Leeds United",
-    "round": "3",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-09-05",
-    "kickoffUtc": "2026-09-05T14:00:00Z",
-    "home": "Brentford",
-    "away": "Sunderland",
+    "home": "Nottingham Forest",
+    "away": "Tottenham Hotspur",
     "round": "3",
     "isFinal": false,
     "isKnockout": false
@@ -271,10 +281,10 @@
   },
   {
     "competition": "PL",
-    "date": "2026-09-05",
-    "kickoffUtc": "2026-09-05T14:00:00Z",
-    "home": "Nottingham Forest",
-    "away": "Tottenham Hotspur",
+    "date": "2026-09-06",
+    "kickoffUtc": "2026-09-06T13:00:00Z",
+    "home": "Everton",
+    "away": "Manchester United",
     "round": "3",
     "isFinal": false,
     "isKnockout": false
@@ -291,11 +301,11 @@
   },
   {
     "competition": "PL",
-    "date": "2026-09-06",
-    "kickoffUtc": "2026-09-06T13:00:00Z",
-    "home": "Everton",
-    "away": "Manchester United",
-    "round": "3",
+    "date": "2026-09-12",
+    "kickoffUtc": "2026-09-12T14:00:00Z",
+    "home": "Aston Villa",
+    "away": "Nottingham Forest",
+    "round": "4",
     "isFinal": false,
     "isKnockout": false
   },
@@ -305,26 +315,6 @@
     "kickoffUtc": "2026-09-12T14:00:00Z",
     "home": "Bournemouth",
     "away": "Brentford",
-    "round": "4",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-09-12",
-    "kickoffUtc": "2026-09-12T14:00:00Z",
-    "home": "Liverpool",
-    "away": "Fulham",
-    "round": "4",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-09-12",
-    "kickoffUtc": "2026-09-12T16:30:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Everton",
     "round": "4",
     "isFinal": false,
     "isKnockout": false
@@ -353,8 +343,18 @@
     "competition": "PL",
     "date": "2026-09-12",
     "kickoffUtc": "2026-09-12T14:00:00Z",
-    "home": "Aston Villa",
-    "away": "Nottingham Forest",
+    "home": "Liverpool",
+    "away": "Fulham",
+    "round": "4",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-09-12",
+    "kickoffUtc": "2026-09-12T16:30:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Everton",
     "round": "4",
     "isFinal": false,
     "isKnockout": false
@@ -372,9 +372,9 @@
   {
     "competition": "PL",
     "date": "2026-09-13",
-    "kickoffUtc": "2026-09-13T15:30:00Z",
-    "home": "Manchester United",
-    "away": "Manchester City",
+    "kickoffUtc": "2026-09-13T13:00:00Z",
+    "home": "Coventry City",
+    "away": "Brighton and Hove Albion",
     "round": "4",
     "isFinal": false,
     "isKnockout": false
@@ -382,9 +382,9 @@
   {
     "competition": "PL",
     "date": "2026-09-13",
-    "kickoffUtc": "2026-09-13T13:00:00Z",
-    "home": "Coventry City",
-    "away": "Brighton and Hove Albion",
+    "kickoffUtc": "2026-09-13T15:30:00Z",
+    "home": "Manchester United",
+    "away": "Manchester City",
     "round": "4",
     "isFinal": false,
     "isKnockout": false
@@ -412,9 +412,19 @@
   {
     "competition": "PL",
     "date": "2026-09-19",
+    "kickoffUtc": "2026-09-19T11:30:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Aston Villa",
+    "round": "5",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-09-19",
     "kickoffUtc": "2026-09-19T14:00:00Z",
-    "home": "Newcastle United",
-    "away": "Hull City",
+    "home": "Brighton and Hove Albion",
+    "away": "Arsenal",
     "round": "5",
     "isFinal": false,
     "isKnockout": false
@@ -432,19 +442,9 @@
   {
     "competition": "PL",
     "date": "2026-09-19",
-    "kickoffUtc": "2026-09-19T11:30:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Aston Villa",
-    "round": "5",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-09-19",
     "kickoffUtc": "2026-09-19T14:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Arsenal",
+    "home": "Newcastle United",
+    "away": "Hull City",
     "round": "5",
     "isFinal": false,
     "isKnockout": false
@@ -472,9 +472,9 @@
   {
     "competition": "PL",
     "date": "2026-09-20",
-    "kickoffUtc": "2026-09-20T15:30:00Z",
-    "home": "Fulham",
-    "away": "Manchester United",
+    "kickoffUtc": "2026-09-20T13:00:00Z",
+    "home": "Leeds United",
+    "away": "Crystal Palace",
     "round": "5",
     "isFinal": false,
     "isKnockout": false
@@ -492,20 +492,10 @@
   {
     "competition": "PL",
     "date": "2026-09-20",
-    "kickoffUtc": "2026-09-20T13:00:00Z",
-    "home": "Leeds United",
-    "away": "Crystal Palace",
+    "kickoffUtc": "2026-09-20T15:30:00Z",
+    "home": "Fulham",
+    "away": "Manchester United",
     "round": "5",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-10-10",
-    "kickoffUtc": "2026-10-10T16:30:00Z",
-    "home": "Manchester United",
-    "away": "Tottenham Hotspur",
-    "round": "6",
     "isFinal": false,
     "isKnockout": false
   },
@@ -515,6 +505,16 @@
     "kickoffUtc": "2026-10-10T11:30:00Z",
     "home": "Arsenal",
     "away": "Leeds United",
+    "round": "6",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-10-10",
+    "kickoffUtc": "2026-10-10T14:00:00Z",
+    "home": "Aston Villa",
+    "away": "Brentford",
     "round": "6",
     "isFinal": false,
     "isKnockout": false
@@ -543,16 +543,6 @@
     "competition": "PL",
     "date": "2026-10-10",
     "kickoffUtc": "2026-10-10T14:00:00Z",
-    "home": "Aston Villa",
-    "away": "Brentford",
-    "round": "6",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-10-10",
-    "kickoffUtc": "2026-10-10T14:00:00Z",
     "home": "Sunderland",
     "away": "Brighton and Hove Albion",
     "round": "6",
@@ -561,10 +551,10 @@
   },
   {
     "competition": "PL",
-    "date": "2026-10-11",
-    "kickoffUtc": "2026-10-11T15:30:00Z",
-    "home": "Liverpool",
-    "away": "Manchester City",
+    "date": "2026-10-10",
+    "kickoffUtc": "2026-10-10T16:30:00Z",
+    "home": "Manchester United",
+    "away": "Tottenham Hotspur",
     "round": "6",
     "isFinal": false,
     "isKnockout": false
@@ -591,31 +581,21 @@
   },
   {
     "competition": "PL",
-    "date": "2026-10-12",
-    "kickoffUtc": "2026-10-12T19:00:00Z",
-    "home": "Coventry City",
-    "away": "Newcastle United",
+    "date": "2026-10-11",
+    "kickoffUtc": "2026-10-11T15:30:00Z",
+    "home": "Liverpool",
+    "away": "Manchester City",
     "round": "6",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2026-10-17",
-    "kickoffUtc": "2026-10-17T16:30:00Z",
-    "home": "Newcastle United",
-    "away": "Aston Villa",
-    "round": "7",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-10-17",
-    "kickoffUtc": "2026-10-17T14:00:00Z",
-    "home": "Fulham",
-    "away": "Hull City",
-    "round": "7",
+    "date": "2026-10-12",
+    "kickoffUtc": "2026-10-12T19:00:00Z",
+    "home": "Coventry City",
+    "away": "Newcastle United",
+    "round": "6",
     "isFinal": false,
     "isKnockout": false
   },
@@ -633,6 +613,26 @@
     "competition": "PL",
     "date": "2026-10-17",
     "kickoffUtc": "2026-10-17T14:00:00Z",
+    "home": "Brentford",
+    "away": "Liverpool",
+    "round": "7",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-10-17",
+    "kickoffUtc": "2026-10-17T14:00:00Z",
+    "home": "Fulham",
+    "away": "Hull City",
+    "round": "7",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-10-17",
+    "kickoffUtc": "2026-10-17T14:00:00Z",
     "home": "Manchester City",
     "away": "Ipswich Town",
     "round": "7",
@@ -642,9 +642,9 @@
   {
     "competition": "PL",
     "date": "2026-10-17",
-    "kickoffUtc": "2026-10-17T14:00:00Z",
-    "home": "Brentford",
-    "away": "Liverpool",
+    "kickoffUtc": "2026-10-17T16:30:00Z",
+    "home": "Newcastle United",
+    "away": "Aston Villa",
     "round": "7",
     "isFinal": false,
     "isKnockout": false
@@ -712,29 +712,19 @@
   {
     "competition": "PL",
     "date": "2026-10-24",
-    "kickoffUtc": "2026-10-24T14:00:00Z",
-    "home": "Arsenal",
-    "away": "Everton",
-    "round": "8",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-10-24",
-    "kickoffUtc": "2026-10-24T16:30:00Z",
-    "home": "Chelsea",
-    "away": "Tottenham Hotspur",
-    "round": "8",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-10-24",
     "kickoffUtc": "2026-10-24T11:30:00Z",
     "home": "Aston Villa",
     "away": "Manchester City",
+    "round": "8",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-10-24",
+    "kickoffUtc": "2026-10-24T14:00:00Z",
+    "home": "Arsenal",
+    "away": "Everton",
     "round": "8",
     "isFinal": false,
     "isKnockout": false
@@ -751,20 +741,10 @@
   },
   {
     "competition": "PL",
-    "date": "2026-10-25",
-    "kickoffUtc": "2026-10-25T14:00:00Z",
-    "home": "Manchester United",
-    "away": "Bournemouth",
-    "round": "8",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-10-25",
-    "kickoffUtc": "2026-10-25T14:00:00Z",
-    "home": "Liverpool",
-    "away": "Brighton and Hove Albion",
+    "date": "2026-10-24",
+    "kickoffUtc": "2026-10-24T16:30:00Z",
+    "home": "Chelsea",
+    "away": "Tottenham Hotspur",
     "round": "8",
     "isFinal": false,
     "isKnockout": false
@@ -792,30 +772,30 @@
   {
     "competition": "PL",
     "date": "2026-10-25",
-    "kickoffUtc": "2026-10-25T16:30:00Z",
-    "home": "Sunderland",
-    "away": "Leeds United",
+    "kickoffUtc": "2026-10-25T14:00:00Z",
+    "home": "Liverpool",
+    "away": "Brighton and Hove Albion",
     "round": "8",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2026-10-31",
-    "kickoffUtc": "2026-10-31T15:00:00Z",
-    "home": "Bournemouth",
-    "away": "Leeds United",
-    "round": "9",
+    "date": "2026-10-25",
+    "kickoffUtc": "2026-10-25T14:00:00Z",
+    "home": "Manchester United",
+    "away": "Bournemouth",
+    "round": "8",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2026-10-31",
-    "kickoffUtc": "2026-10-31T17:30:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Crystal Palace",
-    "round": "9",
+    "date": "2026-10-25",
+    "kickoffUtc": "2026-10-25T16:30:00Z",
+    "home": "Sunderland",
+    "away": "Leeds United",
+    "round": "8",
     "isFinal": false,
     "isKnockout": false
   },
@@ -833,8 +813,8 @@
     "competition": "PL",
     "date": "2026-10-31",
     "kickoffUtc": "2026-10-31T15:00:00Z",
-    "home": "Manchester City",
-    "away": "Brighton and Hove Albion",
+    "home": "Bournemouth",
+    "away": "Leeds United",
     "round": "9",
     "isFinal": false,
     "isKnockout": false
@@ -853,8 +833,38 @@
     "competition": "PL",
     "date": "2026-10-31",
     "kickoffUtc": "2026-10-31T15:00:00Z",
+    "home": "Coventry City",
+    "away": "Sunderland",
+    "round": "9",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-10-31",
+    "kickoffUtc": "2026-10-31T15:00:00Z",
     "home": "Hull City",
     "away": "Ipswich Town",
+    "round": "9",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-10-31",
+    "kickoffUtc": "2026-10-31T15:00:00Z",
+    "home": "Manchester City",
+    "away": "Brighton and Hove Albion",
+    "round": "9",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-10-31",
+    "kickoffUtc": "2026-10-31T17:30:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Crystal Palace",
     "round": "9",
     "isFinal": false,
     "isKnockout": false
@@ -865,16 +875,6 @@
     "kickoffUtc": "2026-10-31T20:00:00Z",
     "home": "Aston Villa",
     "away": "Fulham",
-    "round": "9",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-10-31",
-    "kickoffUtc": "2026-10-31T15:00:00Z",
-    "home": "Coventry City",
-    "away": "Sunderland",
     "round": "9",
     "isFinal": false,
     "isKnockout": false
@@ -912,9 +912,9 @@
   {
     "competition": "PL",
     "date": "2026-11-07",
-    "kickoffUtc": "2026-11-07T15:00:00Z",
-    "home": "Fulham",
-    "away": "Newcastle United",
+    "kickoffUtc": "2026-11-07T12:30:00Z",
+    "home": "Leeds United",
+    "away": "Tottenham Hotspur",
     "round": "10",
     "isFinal": false,
     "isKnockout": false
@@ -932,9 +932,9 @@
   {
     "competition": "PL",
     "date": "2026-11-07",
-    "kickoffUtc": "2026-11-07T12:30:00Z",
-    "home": "Leeds United",
-    "away": "Tottenham Hotspur",
+    "kickoffUtc": "2026-11-07T15:00:00Z",
+    "home": "Fulham",
+    "away": "Newcastle United",
     "round": "10",
     "isFinal": false,
     "isKnockout": false
@@ -945,16 +945,6 @@
     "kickoffUtc": "2026-11-07T17:30:00Z",
     "home": "Nottingham Forest",
     "away": "Manchester City",
-    "round": "10",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-11-08",
-    "kickoffUtc": "2026-11-08T16:30:00Z",
-    "home": "Manchester United",
-    "away": "Aston Villa",
     "round": "10",
     "isFinal": false,
     "isKnockout": false
@@ -1001,41 +991,11 @@
   },
   {
     "competition": "PL",
-    "date": "2026-11-21",
-    "kickoffUtc": "2026-11-21T17:30:00Z",
-    "home": "Newcastle United",
-    "away": "Arsenal",
-    "round": "11",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-11-21",
-    "kickoffUtc": "2026-11-21T15:00:00Z",
-    "home": "Bournemouth",
-    "away": "Nottingham Forest",
-    "round": "11",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-11-21",
-    "kickoffUtc": "2026-11-21T15:00:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Ipswich Town",
-    "round": "11",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-11-21",
-    "kickoffUtc": "2026-11-21T15:00:00Z",
-    "home": "Chelsea",
-    "away": "Leeds United",
-    "round": "11",
+    "date": "2026-11-08",
+    "kickoffUtc": "2026-11-08T16:30:00Z",
+    "home": "Manchester United",
+    "away": "Aston Villa",
+    "round": "10",
     "isFinal": false,
     "isKnockout": false
   },
@@ -1063,6 +1023,26 @@
     "competition": "PL",
     "date": "2026-11-21",
     "kickoffUtc": "2026-11-21T15:00:00Z",
+    "home": "Bournemouth",
+    "away": "Nottingham Forest",
+    "round": "11",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-11-21",
+    "kickoffUtc": "2026-11-21T15:00:00Z",
+    "home": "Chelsea",
+    "away": "Leeds United",
+    "round": "11",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-11-21",
+    "kickoffUtc": "2026-11-21T15:00:00Z",
     "home": "Coventry City",
     "away": "Crystal Palace",
     "round": "11",
@@ -1071,10 +1051,20 @@
   },
   {
     "competition": "PL",
-    "date": "2026-11-22",
-    "kickoffUtc": "2026-11-22T16:30:00Z",
-    "home": "Liverpool",
-    "away": "Manchester United",
+    "date": "2026-11-21",
+    "kickoffUtc": "2026-11-21T15:00:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Ipswich Town",
+    "round": "11",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-11-21",
+    "kickoffUtc": "2026-11-21T17:30:00Z",
+    "home": "Newcastle United",
+    "away": "Arsenal",
     "round": "11",
     "isFinal": false,
     "isKnockout": false
@@ -1085,6 +1075,16 @@
     "kickoffUtc": "2026-11-22T14:00:00Z",
     "home": "Hull City",
     "away": "Brighton and Hove Albion",
+    "round": "11",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-11-22",
+    "kickoffUtc": "2026-11-22T16:30:00Z",
+    "home": "Liverpool",
+    "away": "Manchester United",
     "round": "11",
     "isFinal": false,
     "isKnockout": false
@@ -1113,6 +1113,16 @@
     "competition": "PL",
     "date": "2026-11-28",
     "kickoffUtc": "2026-11-28T15:00:00Z",
+    "home": "Leeds United",
+    "away": "Coventry City",
+    "round": "12",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-11-28",
+    "kickoffUtc": "2026-11-28T15:00:00Z",
     "home": "Manchester United",
     "away": "Brentford",
     "round": "12",
@@ -1125,36 +1135,6 @@
     "kickoffUtc": "2026-11-28T17:30:00Z",
     "home": "Ipswich Town",
     "away": "Aston Villa",
-    "round": "12",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-11-28",
-    "kickoffUtc": "2026-11-28T15:00:00Z",
-    "home": "Leeds United",
-    "away": "Coventry City",
-    "round": "12",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-11-29",
-    "kickoffUtc": "2026-11-29T14:05:00Z",
-    "home": "Fulham",
-    "away": "Bournemouth",
-    "round": "12",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-11-29",
-    "kickoffUtc": "2026-11-29T16:30:00Z",
-    "home": "Arsenal",
-    "away": "Manchester City",
     "round": "12",
     "isFinal": false,
     "isKnockout": false
@@ -1193,6 +1173,16 @@
     "competition": "PL",
     "date": "2026-11-29",
     "kickoffUtc": "2026-11-29T14:05:00Z",
+    "home": "Fulham",
+    "away": "Bournemouth",
+    "round": "12",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-11-29",
+    "kickoffUtc": "2026-11-29T14:05:00Z",
     "home": "Sunderland",
     "away": "Tottenham Hotspur",
     "round": "12",
@@ -1201,10 +1191,130 @@
   },
   {
     "competition": "PL",
+    "date": "2026-11-29",
+    "kickoffUtc": "2026-11-29T16:30:00Z",
+    "home": "Arsenal",
+    "away": "Manchester City",
+    "round": "12",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-01",
+    "kickoffUtc": "2026-12-01T20:00:00Z",
+    "home": "Coventry City",
+    "away": "Ipswich Town",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T19:30:00Z",
+    "home": "Chelsea",
+    "away": "Crystal Palace",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T19:30:00Z",
+    "home": "Hull City",
+    "away": "Nottingham Forest",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T19:30:00Z",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T19:30:00Z",
+    "home": "Manchester City",
+    "away": "Leeds United",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T20:15:00Z",
+    "home": "Aston Villa",
+    "away": "Everton",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T20:15:00Z",
+    "home": "Bournemouth",
+    "away": "Brighton and Hove Albion",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T20:15:00Z",
+    "home": "Brentford",
+    "away": "Arsenal",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-02",
+    "kickoffUtc": "2026-12-02T20:15:00Z",
+    "home": "Newcastle United",
+    "away": "Manchester United",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-03",
+    "kickoffUtc": "2026-12-03T20:00:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Fulham",
+    "round": "13",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
     "date": "2026-12-05",
-    "kickoffUtc": "2026-12-05T16:35:00Z",
-    "home": "Manchester United",
-    "away": "Coventry City",
+    "kickoffUtc": "2026-12-05T12:30:00Z",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "round": "14",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-05",
+    "kickoffUtc": "2026-12-05T15:00:00Z",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
     "round": "14",
     "isFinal": false,
     "isKnockout": false
@@ -1222,29 +1332,19 @@
   {
     "competition": "PL",
     "date": "2026-12-05",
-    "kickoffUtc": "2026-12-05T12:30:00Z",
-    "home": "Chelsea",
-    "away": "Liverpool",
-    "round": "14",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-05",
-    "kickoffUtc": "2026-12-05T20:00:00Z",
-    "home": "Brentford",
-    "away": "Manchester City",
-    "round": "14",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-05",
     "kickoffUtc": "2026-12-05T15:00:00Z",
     "home": "Leeds United",
     "away": "Ipswich Town",
+    "round": "14",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-05",
+    "kickoffUtc": "2026-12-05T16:35:00Z",
+    "home": "Manchester United",
+    "away": "Coventry City",
     "round": "14",
     "isFinal": false,
     "isKnockout": false
@@ -1262,19 +1362,9 @@
   {
     "competition": "PL",
     "date": "2026-12-05",
-    "kickoffUtc": "2026-12-05T15:00:00Z",
-    "home": "Aston Villa",
-    "away": "Crystal Palace",
-    "round": "14",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-06",
-    "kickoffUtc": "2026-12-06T14:00:00Z",
-    "home": "Newcastle United",
-    "away": "Sunderland",
+    "kickoffUtc": "2026-12-05T20:00:00Z",
+    "home": "Brentford",
+    "away": "Manchester City",
     "round": "14",
     "isFinal": false,
     "isKnockout": false
@@ -1285,6 +1375,16 @@
     "kickoffUtc": "2026-12-06T14:00:00Z",
     "home": "Everton",
     "away": "Fulham",
+    "round": "14",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-06",
+    "kickoffUtc": "2026-12-06T14:00:00Z",
+    "home": "Newcastle United",
+    "away": "Sunderland",
     "round": "14",
     "isFinal": false,
     "isKnockout": false
@@ -1313,6 +1413,16 @@
     "competition": "PL",
     "date": "2026-12-12",
     "kickoffUtc": "2026-12-12T15:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Newcastle United",
+    "round": "15",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-12",
+    "kickoffUtc": "2026-12-12T15:00:00Z",
     "home": "Liverpool",
     "away": "Leeds United",
     "round": "15",
@@ -1325,16 +1435,6 @@
     "kickoffUtc": "2026-12-12T17:30:00Z",
     "home": "Manchester City",
     "away": "Chelsea",
-    "round": "15",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-12",
-    "kickoffUtc": "2026-12-12T15:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Newcastle United",
     "round": "15",
     "isFinal": false,
     "isKnockout": false
@@ -1355,16 +1455,6 @@
     "kickoffUtc": "2026-12-13T14:00:00Z",
     "home": "Brighton and Hove Albion",
     "away": "Everton",
-    "round": "15",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-13",
-    "kickoffUtc": "2026-12-13T19:00:00Z",
-    "home": "Crystal Palace",
-    "away": "Manchester United",
     "round": "15",
     "isFinal": false,
     "isKnockout": false
@@ -1391,41 +1481,21 @@
   },
   {
     "competition": "PL",
-    "date": "2026-12-14",
-    "kickoffUtc": "2026-12-14T20:00:00Z",
-    "home": "Hull City",
-    "away": "Tottenham Hotspur",
+    "date": "2026-12-13",
+    "kickoffUtc": "2026-12-13T19:00:00Z",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
     "round": "15",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2026-12-19",
-    "kickoffUtc": "2026-12-19T15:00:00Z",
-    "home": "Bournemouth",
-    "away": "Coventry City",
-    "round": "16",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-19",
-    "kickoffUtc": "2026-12-19T17:30:00Z",
-    "home": "Liverpool",
+    "date": "2026-12-14",
+    "kickoffUtc": "2026-12-14T20:00:00Z",
+    "home": "Hull City",
     "away": "Tottenham Hotspur",
-    "round": "16",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-19",
-    "kickoffUtc": "2026-12-19T15:00:00Z",
-    "home": "Manchester City",
-    "away": "Hull City",
-    "round": "16",
+    "round": "15",
     "isFinal": false,
     "isKnockout": false
   },
@@ -1443,6 +1513,16 @@
     "competition": "PL",
     "date": "2026-12-19",
     "kickoffUtc": "2026-12-19T15:00:00Z",
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "round": "16",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-19",
+    "kickoffUtc": "2026-12-19T15:00:00Z",
     "home": "Leeds United",
     "away": "Fulham",
     "round": "16",
@@ -1451,10 +1531,20 @@
   },
   {
     "competition": "PL",
-    "date": "2026-12-20",
-    "kickoffUtc": "2026-12-20T16:30:00Z",
-    "home": "Arsenal",
-    "away": "Manchester United",
+    "date": "2026-12-19",
+    "kickoffUtc": "2026-12-19T15:00:00Z",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "round": "16",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-19",
+    "kickoffUtc": "2026-12-19T17:30:00Z",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
     "round": "16",
     "isFinal": false,
     "isKnockout": false
@@ -1491,6 +1581,16 @@
   },
   {
     "competition": "PL",
+    "date": "2026-12-20",
+    "kickoffUtc": "2026-12-20T16:30:00Z",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "round": "16",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
     "date": "2026-12-21",
     "kickoffUtc": "2026-12-21T20:00:00Z",
     "home": "Chelsea",
@@ -1502,19 +1602,9 @@
   {
     "competition": "PL",
     "date": "2026-12-26",
-    "kickoffUtc": "2026-12-26T20:00:00Z",
-    "home": "Newcastle United",
-    "away": "Manchester City",
-    "round": "17",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-26",
-    "kickoffUtc": "2026-12-26T15:00:00Z",
-    "home": "Fulham",
-    "away": "Brighton and Hove Albion",
+    "kickoffUtc": "2026-12-26T12:30:00Z",
+    "home": "Aston Villa",
+    "away": "Leeds United",
     "round": "17",
     "isFinal": false,
     "isKnockout": false
@@ -1533,8 +1623,8 @@
     "competition": "PL",
     "date": "2026-12-26",
     "kickoffUtc": "2026-12-26T15:00:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Bournemouth",
+    "home": "Fulham",
+    "away": "Brighton and Hove Albion",
     "round": "17",
     "isFinal": false,
     "isKnockout": false
@@ -1552,6 +1642,16 @@
   {
     "competition": "PL",
     "date": "2026-12-26",
+    "kickoffUtc": "2026-12-26T15:00:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Bournemouth",
+    "round": "17",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-26",
     "kickoffUtc": "2026-12-26T17:30:00Z",
     "home": "Hull City",
     "away": "Liverpool",
@@ -1562,9 +1662,19 @@
   {
     "competition": "PL",
     "date": "2026-12-26",
-    "kickoffUtc": "2026-12-26T12:30:00Z",
-    "home": "Aston Villa",
-    "away": "Leeds United",
+    "kickoffUtc": "2026-12-26T20:00:00Z",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "round": "17",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-27",
+    "kickoffUtc": "2026-12-27T14:00:00Z",
+    "home": "Coventry City",
+    "away": "Chelsea",
     "round": "17",
     "isFinal": false,
     "isKnockout": false
@@ -1591,20 +1701,10 @@
   },
   {
     "competition": "PL",
-    "date": "2026-12-27",
-    "kickoffUtc": "2026-12-27T14:00:00Z",
-    "home": "Coventry City",
-    "away": "Chelsea",
-    "round": "17",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
     "date": "2026-12-29",
-    "kickoffUtc": "2026-12-29T20:15:00Z",
-    "home": "Everton",
-    "away": "Manchester City",
+    "kickoffUtc": "2026-12-29T19:30:00Z",
+    "home": "Hull City",
+    "away": "Leeds United",
     "round": "18",
     "isFinal": false,
     "isKnockout": false
@@ -1622,9 +1722,39 @@
   {
     "competition": "PL",
     "date": "2026-12-29",
-    "kickoffUtc": "2026-12-29T19:30:00Z",
-    "home": "Hull City",
-    "away": "Leeds United",
+    "kickoffUtc": "2026-12-29T20:15:00Z",
+    "home": "Everton",
+    "away": "Manchester City",
+    "round": "18",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-30",
+    "kickoffUtc": "2026-12-30T19:30:00Z",
+    "home": "Coventry City",
+    "away": "Brentford",
+    "round": "18",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-30",
+    "kickoffUtc": "2026-12-30T19:30:00Z",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "round": "18",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2026-12-30",
+    "kickoffUtc": "2026-12-30T19:30:00Z",
+    "home": "Fulham",
+    "away": "Arsenal",
     "round": "18",
     "isFinal": false,
     "isKnockout": false
@@ -1652,19 +1782,9 @@
   {
     "competition": "PL",
     "date": "2026-12-30",
-    "kickoffUtc": "2026-12-30T19:30:00Z",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "round": "18",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-30",
-    "kickoffUtc": "2026-12-30T19:30:00Z",
-    "home": "Crystal Palace",
-    "away": "Bournemouth",
+    "kickoffUtc": "2026-12-30T20:15:00Z",
+    "home": "Aston Villa",
+    "away": "Liverpool",
     "round": "18",
     "isFinal": false,
     "isKnockout": false
@@ -1681,60 +1801,10 @@
   },
   {
     "competition": "PL",
-    "date": "2026-12-30",
-    "kickoffUtc": "2026-12-30T20:15:00Z",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "round": "18",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2026-12-30",
-    "kickoffUtc": "2026-12-30T19:30:00Z",
-    "home": "Coventry City",
-    "away": "Brentford",
-    "round": "18",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
     "date": "2027-01-01",
     "kickoffUtc": "2027-01-01T20:00:00Z",
     "home": "Leeds United",
     "away": "Everton",
-    "round": "19",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-02",
-    "kickoffUtc": "2027-01-02T17:30:00Z",
-    "home": "Bournemouth",
-    "away": "Aston Villa",
-    "round": "19",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-02",
-    "kickoffUtc": "2027-01-02T15:00:00Z",
-    "home": "Liverpool",
-    "away": "Coventry City",
-    "round": "19",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-02",
-    "kickoffUtc": "2027-01-02T15:00:00Z",
-    "home": "Arsenal",
-    "away": "Ipswich Town",
     "round": "19",
     "isFinal": false,
     "isKnockout": false
@@ -1753,8 +1823,28 @@
     "competition": "PL",
     "date": "2027-01-02",
     "kickoffUtc": "2027-01-02T15:00:00Z",
+    "home": "Arsenal",
+    "away": "Ipswich Town",
+    "round": "19",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-02",
+    "kickoffUtc": "2027-01-02T15:00:00Z",
     "home": "Brentford",
     "away": "Crystal Palace",
+    "round": "19",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-02",
+    "kickoffUtc": "2027-01-02T15:00:00Z",
+    "home": "Liverpool",
+    "away": "Coventry City",
     "round": "19",
     "isFinal": false,
     "isKnockout": false
@@ -1775,6 +1865,16 @@
     "kickoffUtc": "2027-01-02T15:00:00Z",
     "home": "Sunderland",
     "away": "Hull City",
+    "round": "19",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-02",
+    "kickoffUtc": "2027-01-02T17:30:00Z",
+    "home": "Bournemouth",
+    "away": "Aston Villa",
     "round": "19",
     "isFinal": false,
     "isKnockout": false
@@ -1813,8 +1913,8 @@
     "competition": "PL",
     "date": "2027-01-05",
     "kickoffUtc": "2027-01-05T19:30:00Z",
-    "home": "Everton",
-    "away": "Aston Villa",
+    "home": "Brighton and Hove Albion",
+    "away": "Bournemouth",
     "round": "20",
     "isFinal": false,
     "isKnockout": false
@@ -1823,8 +1923,8 @@
     "competition": "PL",
     "date": "2027-01-05",
     "kickoffUtc": "2027-01-05T19:30:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Bournemouth",
+    "home": "Everton",
+    "away": "Aston Villa",
     "round": "20",
     "isFinal": false,
     "isKnockout": false
@@ -1853,8 +1953,8 @@
     "competition": "PL",
     "date": "2027-01-06",
     "kickoffUtc": "2027-01-06T19:30:00Z",
-    "home": "Fulham",
-    "away": "Tottenham Hotspur",
+    "home": "Crystal Palace",
+    "away": "Chelsea",
     "round": "20",
     "isFinal": false,
     "isKnockout": false
@@ -1863,8 +1963,8 @@
     "competition": "PL",
     "date": "2027-01-06",
     "kickoffUtc": "2027-01-06T19:30:00Z",
-    "home": "Crystal Palace",
-    "away": "Chelsea",
+    "home": "Fulham",
+    "away": "Tottenham Hotspur",
     "round": "20",
     "isFinal": false,
     "isKnockout": false
@@ -1903,8 +2003,8 @@
     "competition": "PL",
     "date": "2027-01-16",
     "kickoffUtc": "2027-01-16T15:00:00Z",
-    "home": "Newcastle United",
-    "away": "Fulham",
+    "home": "Aston Villa",
+    "away": "Manchester United",
     "round": "21",
     "isFinal": false,
     "isKnockout": false
@@ -1923,18 +2023,8 @@
     "competition": "PL",
     "date": "2027-01-16",
     "kickoffUtc": "2027-01-16T15:00:00Z",
-    "home": "Liverpool",
-    "away": "Crystal Palace",
-    "round": "21",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-16",
-    "kickoffUtc": "2027-01-16T15:00:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Leeds United",
+    "home": "Brentford",
+    "away": "Brighton and Hove Albion",
     "round": "21",
     "isFinal": false,
     "isKnockout": false
@@ -1953,18 +2043,8 @@
     "competition": "PL",
     "date": "2027-01-16",
     "kickoffUtc": "2027-01-16T15:00:00Z",
-    "home": "Manchester City",
-    "away": "Nottingham Forest",
-    "round": "21",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-16",
-    "kickoffUtc": "2027-01-16T15:00:00Z",
-    "home": "Brentford",
-    "away": "Brighton and Hove Albion",
+    "home": "Coventry City",
+    "away": "Everton",
     "round": "21",
     "isFinal": false,
     "isKnockout": false
@@ -1983,8 +2063,8 @@
     "competition": "PL",
     "date": "2027-01-16",
     "kickoffUtc": "2027-01-16T15:00:00Z",
-    "home": "Aston Villa",
-    "away": "Manchester United",
+    "home": "Liverpool",
+    "away": "Crystal Palace",
     "round": "21",
     "isFinal": false,
     "isKnockout": false
@@ -1993,29 +2073,29 @@
     "competition": "PL",
     "date": "2027-01-16",
     "kickoffUtc": "2027-01-16T15:00:00Z",
-    "home": "Coventry City",
-    "away": "Everton",
+    "home": "Manchester City",
+    "away": "Nottingham Forest",
     "round": "21",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2027-01-23",
-    "kickoffUtc": "2027-01-23T15:00:00Z",
-    "home": "Manchester United",
-    "away": "Liverpool",
-    "round": "22",
+    "date": "2027-01-16",
+    "kickoffUtc": "2027-01-16T15:00:00Z",
+    "home": "Newcastle United",
+    "away": "Fulham",
+    "round": "21",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2027-01-23",
-    "kickoffUtc": "2027-01-23T15:00:00Z",
-    "home": "Fulham",
-    "away": "Aston Villa",
-    "round": "22",
+    "date": "2027-01-16",
+    "kickoffUtc": "2027-01-16T15:00:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Leeds United",
+    "round": "21",
     "isFinal": false,
     "isKnockout": false
   },
@@ -2025,16 +2105,6 @@
     "kickoffUtc": "2027-01-23T15:00:00Z",
     "home": "Arsenal",
     "away": "Newcastle United",
-    "round": "22",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-23",
-    "kickoffUtc": "2027-01-23T15:00:00Z",
-    "home": "Everton",
-    "away": "Brentford",
     "round": "22",
     "isFinal": false,
     "isKnockout": false
@@ -2063,6 +2133,26 @@
     "competition": "PL",
     "date": "2027-01-23",
     "kickoffUtc": "2027-01-23T15:00:00Z",
+    "home": "Everton",
+    "away": "Brentford",
+    "round": "22",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-23",
+    "kickoffUtc": "2027-01-23T15:00:00Z",
+    "home": "Fulham",
+    "away": "Aston Villa",
+    "round": "22",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-23",
+    "kickoffUtc": "2027-01-23T15:00:00Z",
     "home": "Ipswich Town",
     "away": "Hull City",
     "round": "22",
@@ -2083,6 +2173,16 @@
     "competition": "PL",
     "date": "2027-01-23",
     "kickoffUtc": "2027-01-23T15:00:00Z",
+    "home": "Manchester United",
+    "away": "Liverpool",
+    "round": "22",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-23",
+    "kickoffUtc": "2027-01-23T15:00:00Z",
     "home": "Nottingham Forest",
     "away": "Bournemouth",
     "round": "22",
@@ -2103,8 +2203,8 @@
     "competition": "PL",
     "date": "2027-01-30",
     "kickoffUtc": "2027-01-30T15:00:00Z",
-    "home": "Newcastle United",
-    "away": "Brighton and Hove Albion",
+    "home": "Aston Villa",
+    "away": "Ipswich Town",
     "round": "23",
     "isFinal": false,
     "isKnockout": false
@@ -2123,18 +2223,8 @@
     "competition": "PL",
     "date": "2027-01-30",
     "kickoffUtc": "2027-01-30T15:00:00Z",
-    "home": "Liverpool",
-    "away": "Everton",
-    "round": "23",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-30",
-    "kickoffUtc": "2027-01-30T15:00:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Sunderland",
+    "home": "Brentford",
+    "away": "Manchester United",
     "round": "23",
     "isFinal": false,
     "isKnockout": false
@@ -2153,18 +2243,8 @@
     "competition": "PL",
     "date": "2027-01-30",
     "kickoffUtc": "2027-01-30T15:00:00Z",
-    "home": "Manchester City",
-    "away": "Arsenal",
-    "round": "23",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-01-30",
-    "kickoffUtc": "2027-01-30T15:00:00Z",
-    "home": "Brentford",
-    "away": "Manchester United",
+    "home": "Coventry City",
+    "away": "Leeds United",
     "round": "23",
     "isFinal": false,
     "isKnockout": false
@@ -2183,8 +2263,8 @@
     "competition": "PL",
     "date": "2027-01-30",
     "kickoffUtc": "2027-01-30T15:00:00Z",
-    "home": "Aston Villa",
-    "away": "Ipswich Town",
+    "home": "Liverpool",
+    "away": "Everton",
     "round": "23",
     "isFinal": false,
     "isKnockout": false
@@ -2193,9 +2273,199 @@
     "competition": "PL",
     "date": "2027-01-30",
     "kickoffUtc": "2027-01-30T15:00:00Z",
-    "home": "Coventry City",
-    "away": "Leeds United",
+    "home": "Manchester City",
+    "away": "Arsenal",
     "round": "23",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-30",
+    "kickoffUtc": "2027-01-30T15:00:00Z",
+    "home": "Newcastle United",
+    "away": "Brighton and Hove Albion",
+    "round": "23",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-01-30",
+    "kickoffUtc": "2027-01-30T15:00:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Sunderland",
+    "round": "23",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Arsenal",
+    "away": "Liverpool",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Brighton and Hove Albion",
+    "away": "Hull City",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Crystal Palace",
+    "away": "Coventry City",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Everton",
+    "away": "Newcastle United",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Fulham",
+    "away": "Manchester City",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Tottenham Hotspur",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Leeds United",
+    "away": "Bournemouth",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Manchester United",
+    "away": "Chelsea",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Nottingham Forest",
+    "away": "Brentford",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-06",
+    "kickoffUtc": "2027-02-06T15:00:00Z",
+    "home": "Sunderland",
+    "away": "Aston Villa",
+    "round": "24",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-10",
+    "kickoffUtc": "2027-02-10T20:00:00Z",
+    "home": "Aston Villa",
+    "away": "Bournemouth",
+    "round": "25",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-10",
+    "kickoffUtc": "2027-02-10T20:00:00Z",
+    "home": "Coventry City",
+    "away": "Liverpool",
+    "round": "25",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-10",
+    "kickoffUtc": "2027-02-10T20:00:00Z",
+    "home": "Crystal Palace",
+    "away": "Brentford",
+    "round": "25",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-10",
+    "kickoffUtc": "2027-02-10T20:00:00Z",
+    "home": "Everton",
+    "away": "Leeds United",
+    "round": "25",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-10",
+    "kickoffUtc": "2027-02-10T20:00:00Z",
+    "home": "Fulham",
+    "away": "Nottingham Forest",
+    "round": "25",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-10",
+    "kickoffUtc": "2027-02-10T20:00:00Z",
+    "home": "Hull City",
+    "away": "Sunderland",
+    "round": "25",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-10",
+    "kickoffUtc": "2027-02-10T20:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Arsenal",
+    "round": "25",
     "isFinal": false,
     "isKnockout": false
   },
@@ -2223,99 +2493,9 @@
     "competition": "PL",
     "date": "2027-02-10",
     "kickoffUtc": "2027-02-10T20:00:00Z",
-    "home": "Fulham",
-    "away": "Nottingham Forest",
-    "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-10",
-    "kickoffUtc": "2027-02-10T20:00:00Z",
-    "home": "Everton",
-    "away": "Leeds United",
-    "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-10",
-    "kickoffUtc": "2027-02-10T20:00:00Z",
     "home": "Tottenham Hotspur",
     "away": "Manchester City",
     "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-10",
-    "kickoffUtc": "2027-02-10T20:00:00Z",
-    "home": "Crystal Palace",
-    "away": "Brentford",
-    "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-10",
-    "kickoffUtc": "2027-02-10T20:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Arsenal",
-    "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-10",
-    "kickoffUtc": "2027-02-10T20:00:00Z",
-    "home": "Hull City",
-    "away": "Sunderland",
-    "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-10",
-    "kickoffUtc": "2027-02-10T20:00:00Z",
-    "home": "Aston Villa",
-    "away": "Bournemouth",
-    "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-10",
-    "kickoffUtc": "2027-02-10T20:00:00Z",
-    "home": "Coventry City",
-    "away": "Liverpool",
-    "round": "25",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-20",
-    "kickoffUtc": "2027-02-20T15:00:00Z",
-    "home": "Bournemouth",
-    "away": "Crystal Palace",
-    "round": "26",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-20",
-    "kickoffUtc": "2027-02-20T15:00:00Z",
-    "home": "Liverpool",
-    "away": "Hull City",
-    "round": "26",
     "isFinal": false,
     "isKnockout": false
   },
@@ -2333,28 +2513,8 @@
     "competition": "PL",
     "date": "2027-02-20",
     "kickoffUtc": "2027-02-20T15:00:00Z",
-    "home": "Chelsea",
-    "away": "Ipswich Town",
-    "round": "26",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-20",
-    "kickoffUtc": "2027-02-20T15:00:00Z",
-    "home": "Manchester City",
-    "away": "Newcastle United",
-    "round": "26",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-20",
-    "kickoffUtc": "2027-02-20T15:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Tottenham Hotspur",
+    "home": "Bournemouth",
+    "away": "Crystal Palace",
     "round": "26",
     "isFinal": false,
     "isKnockout": false
@@ -2373,8 +2533,48 @@
     "competition": "PL",
     "date": "2027-02-20",
     "kickoffUtc": "2027-02-20T15:00:00Z",
+    "home": "Brighton and Hove Albion",
+    "away": "Tottenham Hotspur",
+    "round": "26",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-20",
+    "kickoffUtc": "2027-02-20T15:00:00Z",
+    "home": "Chelsea",
+    "away": "Ipswich Town",
+    "round": "26",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-20",
+    "kickoffUtc": "2027-02-20T15:00:00Z",
     "home": "Leeds United",
     "away": "Aston Villa",
+    "round": "26",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-20",
+    "kickoffUtc": "2027-02-20T15:00:00Z",
+    "home": "Liverpool",
+    "away": "Hull City",
+    "round": "26",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-20",
+    "kickoffUtc": "2027-02-20T15:00:00Z",
+    "home": "Manchester City",
+    "away": "Newcastle United",
     "round": "26",
     "isFinal": false,
     "isKnockout": false
@@ -2403,6 +2603,76 @@
     "competition": "PL",
     "date": "2027-02-27",
     "kickoffUtc": "2027-02-27T15:00:00Z",
+    "home": "Aston Villa",
+    "away": "Chelsea",
+    "round": "27",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-27",
+    "kickoffUtc": "2027-02-27T15:00:00Z",
+    "home": "Coventry City",
+    "away": "Bournemouth",
+    "round": "27",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-27",
+    "kickoffUtc": "2027-02-27T15:00:00Z",
+    "home": "Crystal Palace",
+    "away": "Sunderland",
+    "round": "27",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-27",
+    "kickoffUtc": "2027-02-27T15:00:00Z",
+    "home": "Everton",
+    "away": "Nottingham Forest",
+    "round": "27",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-27",
+    "kickoffUtc": "2027-02-27T15:00:00Z",
+    "home": "Fulham",
+    "away": "Leeds United",
+    "round": "27",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-27",
+    "kickoffUtc": "2027-02-27T15:00:00Z",
+    "home": "Hull City",
+    "away": "Manchester City",
+    "round": "27",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-27",
+    "kickoffUtc": "2027-02-27T15:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Brighton and Hove Albion",
+    "round": "27",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-02-27",
+    "kickoffUtc": "2027-02-27T15:00:00Z",
     "home": "Manchester United",
     "away": "Arsenal",
     "round": "27",
@@ -2423,99 +2693,9 @@
     "competition": "PL",
     "date": "2027-02-27",
     "kickoffUtc": "2027-02-27T15:00:00Z",
-    "home": "Fulham",
-    "away": "Leeds United",
-    "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-27",
-    "kickoffUtc": "2027-02-27T15:00:00Z",
-    "home": "Everton",
-    "away": "Nottingham Forest",
-    "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-27",
-    "kickoffUtc": "2027-02-27T15:00:00Z",
     "home": "Tottenham Hotspur",
     "away": "Liverpool",
     "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-27",
-    "kickoffUtc": "2027-02-27T15:00:00Z",
-    "home": "Crystal Palace",
-    "away": "Sunderland",
-    "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-27",
-    "kickoffUtc": "2027-02-27T15:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Brighton and Hove Albion",
-    "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-27",
-    "kickoffUtc": "2027-02-27T15:00:00Z",
-    "home": "Hull City",
-    "away": "Manchester City",
-    "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-27",
-    "kickoffUtc": "2027-02-27T15:00:00Z",
-    "home": "Aston Villa",
-    "away": "Chelsea",
-    "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-02-27",
-    "kickoffUtc": "2027-02-27T15:00:00Z",
-    "home": "Coventry City",
-    "away": "Bournemouth",
-    "round": "27",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-03",
-    "kickoffUtc": "2027-03-03T20:00:00Z",
-    "home": "Bournemouth",
-    "away": "Tottenham Hotspur",
-    "round": "28",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-03",
-    "kickoffUtc": "2027-03-03T20:00:00Z",
-    "home": "Liverpool",
-    "away": "Aston Villa",
-    "round": "28",
     "isFinal": false,
     "isKnockout": false
   },
@@ -2533,28 +2713,8 @@
     "competition": "PL",
     "date": "2027-03-03",
     "kickoffUtc": "2027-03-03T20:00:00Z",
-    "home": "Chelsea",
-    "away": "Coventry City",
-    "round": "28",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-03",
-    "kickoffUtc": "2027-03-03T20:00:00Z",
-    "home": "Manchester City",
-    "away": "Everton",
-    "round": "28",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-03",
-    "kickoffUtc": "2027-03-03T20:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Fulham",
+    "home": "Bournemouth",
+    "away": "Tottenham Hotspur",
     "round": "28",
     "isFinal": false,
     "isKnockout": false
@@ -2573,8 +2733,48 @@
     "competition": "PL",
     "date": "2027-03-03",
     "kickoffUtc": "2027-03-03T20:00:00Z",
+    "home": "Brighton and Hove Albion",
+    "away": "Fulham",
+    "round": "28",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-03",
+    "kickoffUtc": "2027-03-03T20:00:00Z",
+    "home": "Chelsea",
+    "away": "Coventry City",
+    "round": "28",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-03",
+    "kickoffUtc": "2027-03-03T20:00:00Z",
     "home": "Leeds United",
     "away": "Hull City",
+    "round": "28",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-03",
+    "kickoffUtc": "2027-03-03T20:00:00Z",
+    "home": "Liverpool",
+    "away": "Aston Villa",
+    "round": "28",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-03",
+    "kickoffUtc": "2027-03-03T20:00:00Z",
+    "home": "Manchester City",
+    "away": "Everton",
     "round": "28",
     "isFinal": false,
     "isKnockout": false
@@ -2603,8 +2803,8 @@
     "competition": "PL",
     "date": "2027-03-13",
     "kickoffUtc": "2027-03-13T15:00:00Z",
-    "home": "Manchester United",
-    "away": "Everton",
+    "home": "Aston Villa",
+    "away": "Hull City",
     "round": "29",
     "isFinal": false,
     "isKnockout": false
@@ -2623,28 +2823,18 @@
     "competition": "PL",
     "date": "2027-03-13",
     "kickoffUtc": "2027-03-13T15:00:00Z",
-    "home": "Liverpool",
-    "away": "Ipswich Town",
-    "round": "29",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-13",
-    "kickoffUtc": "2027-03-13T15:00:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Nottingham Forest",
-    "round": "29",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-13",
-    "kickoffUtc": "2027-03-13T15:00:00Z",
     "home": "Chelsea",
     "away": "Arsenal",
+    "round": "29",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-13",
+    "kickoffUtc": "2027-03-13T15:00:00Z",
+    "home": "Coventry City",
+    "away": "Manchester City",
     "round": "29",
     "isFinal": false,
     "isKnockout": false
@@ -2673,8 +2863,18 @@
     "competition": "PL",
     "date": "2027-03-13",
     "kickoffUtc": "2027-03-13T15:00:00Z",
-    "home": "Aston Villa",
-    "away": "Hull City",
+    "home": "Liverpool",
+    "away": "Ipswich Town",
+    "round": "29",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-13",
+    "kickoffUtc": "2027-03-13T15:00:00Z",
+    "home": "Manchester United",
+    "away": "Everton",
     "round": "29",
     "isFinal": false,
     "isKnockout": false
@@ -2693,8 +2893,8 @@
     "competition": "PL",
     "date": "2027-03-13",
     "kickoffUtc": "2027-03-13T15:00:00Z",
-    "home": "Coventry City",
-    "away": "Manchester City",
+    "home": "Tottenham Hotspur",
+    "away": "Nottingham Forest",
     "round": "29",
     "isFinal": false,
     "isKnockout": false
@@ -2703,58 +2903,8 @@
     "competition": "PL",
     "date": "2027-03-20",
     "kickoffUtc": "2027-03-20T15:00:00Z",
-    "home": "Newcastle United",
-    "away": "Leeds United",
-    "round": "30",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-20",
-    "kickoffUtc": "2027-03-20T15:00:00Z",
-    "home": "Fulham",
-    "away": "Liverpool",
-    "round": "30",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-20",
-    "kickoffUtc": "2027-03-20T15:00:00Z",
     "home": "Arsenal",
     "away": "Sunderland",
-    "round": "30",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-20",
-    "kickoffUtc": "2027-03-20T15:00:00Z",
-    "home": "Everton",
-    "away": "Tottenham Hotspur",
-    "round": "30",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-20",
-    "kickoffUtc": "2027-03-20T15:00:00Z",
-    "home": "Manchester City",
-    "away": "Manchester United",
-    "round": "30",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-03-20",
-    "kickoffUtc": "2027-03-20T15:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Coventry City",
     "round": "30",
     "isFinal": false,
     "isKnockout": false
@@ -2773,8 +2923,28 @@
     "competition": "PL",
     "date": "2027-03-20",
     "kickoffUtc": "2027-03-20T15:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Crystal Palace",
+    "home": "Brighton and Hove Albion",
+    "away": "Coventry City",
+    "round": "30",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-20",
+    "kickoffUtc": "2027-03-20T15:00:00Z",
+    "home": "Everton",
+    "away": "Tottenham Hotspur",
+    "round": "30",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-20",
+    "kickoffUtc": "2027-03-20T15:00:00Z",
+    "home": "Fulham",
+    "away": "Liverpool",
     "round": "30",
     "isFinal": false,
     "isKnockout": false
@@ -2793,6 +2963,36 @@
     "competition": "PL",
     "date": "2027-03-20",
     "kickoffUtc": "2027-03-20T15:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Crystal Palace",
+    "round": "30",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-20",
+    "kickoffUtc": "2027-03-20T15:00:00Z",
+    "home": "Manchester City",
+    "away": "Manchester United",
+    "round": "30",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-20",
+    "kickoffUtc": "2027-03-20T15:00:00Z",
+    "home": "Newcastle United",
+    "away": "Leeds United",
+    "round": "30",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-03-20",
+    "kickoffUtc": "2027-03-20T15:00:00Z",
     "home": "Nottingham Forest",
     "away": "Aston Villa",
     "round": "30",
@@ -2803,8 +3003,8 @@
     "competition": "PL",
     "date": "2027-04-10",
     "kickoffUtc": "2027-04-10T14:00:00Z",
-    "home": "Manchester United",
-    "away": "Hull City",
+    "home": "Aston Villa",
+    "away": "Brighton and Hove Albion",
     "round": "31",
     "isFinal": false,
     "isKnockout": false
@@ -2823,28 +3023,18 @@
     "competition": "PL",
     "date": "2027-04-10",
     "kickoffUtc": "2027-04-10T14:00:00Z",
-    "home": "Liverpool",
-    "away": "Newcastle United",
-    "round": "31",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-10",
-    "kickoffUtc": "2027-04-10T14:00:00Z",
-    "home": "Tottenham Hotspur",
-    "away": "Brentford",
-    "round": "31",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-10",
-    "kickoffUtc": "2027-04-10T14:00:00Z",
     "home": "Chelsea",
     "away": "Fulham",
+    "round": "31",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-10",
+    "kickoffUtc": "2027-04-10T14:00:00Z",
+    "home": "Coventry City",
+    "away": "Arsenal",
     "round": "31",
     "isFinal": false,
     "isKnockout": false
@@ -2873,8 +3063,18 @@
     "competition": "PL",
     "date": "2027-04-10",
     "kickoffUtc": "2027-04-10T14:00:00Z",
-    "home": "Aston Villa",
-    "away": "Brighton and Hove Albion",
+    "home": "Liverpool",
+    "away": "Newcastle United",
+    "round": "31",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-10",
+    "kickoffUtc": "2027-04-10T14:00:00Z",
+    "home": "Manchester United",
+    "away": "Hull City",
     "round": "31",
     "isFinal": false,
     "isKnockout": false
@@ -2893,8 +3093,8 @@
     "competition": "PL",
     "date": "2027-04-10",
     "kickoffUtc": "2027-04-10T14:00:00Z",
-    "home": "Coventry City",
-    "away": "Arsenal",
+    "home": "Tottenham Hotspur",
+    "away": "Brentford",
     "round": "31",
     "isFinal": false,
     "isKnockout": false
@@ -2903,58 +3103,8 @@
     "competition": "PL",
     "date": "2027-04-17",
     "kickoffUtc": "2027-04-17T14:00:00Z",
-    "home": "Newcastle United",
-    "away": "Tottenham Hotspur",
-    "round": "32",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-17",
-    "kickoffUtc": "2027-04-17T14:00:00Z",
-    "home": "Fulham",
-    "away": "Sunderland",
-    "round": "32",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-17",
-    "kickoffUtc": "2027-04-17T14:00:00Z",
     "home": "Arsenal",
     "away": "Aston Villa",
-    "round": "32",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-17",
-    "kickoffUtc": "2027-04-17T14:00:00Z",
-    "home": "Everton",
-    "away": "Bournemouth",
-    "round": "32",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-17",
-    "kickoffUtc": "2027-04-17T14:00:00Z",
-    "home": "Manchester City",
-    "away": "Crystal Palace",
-    "round": "32",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-17",
-    "kickoffUtc": "2027-04-17T14:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Chelsea",
     "round": "32",
     "isFinal": false,
     "isKnockout": false
@@ -2973,8 +3123,28 @@
     "competition": "PL",
     "date": "2027-04-17",
     "kickoffUtc": "2027-04-17T14:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Manchester United",
+    "home": "Brighton and Hove Albion",
+    "away": "Chelsea",
+    "round": "32",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-17",
+    "kickoffUtc": "2027-04-17T14:00:00Z",
+    "home": "Everton",
+    "away": "Bournemouth",
+    "round": "32",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-17",
+    "kickoffUtc": "2027-04-17T14:00:00Z",
+    "home": "Fulham",
+    "away": "Sunderland",
     "round": "32",
     "isFinal": false,
     "isKnockout": false
@@ -2993,9 +3163,99 @@
     "competition": "PL",
     "date": "2027-04-17",
     "kickoffUtc": "2027-04-17T14:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Manchester United",
+    "round": "32",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-17",
+    "kickoffUtc": "2027-04-17T14:00:00Z",
+    "home": "Manchester City",
+    "away": "Crystal Palace",
+    "round": "32",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-17",
+    "kickoffUtc": "2027-04-17T14:00:00Z",
+    "home": "Newcastle United",
+    "away": "Tottenham Hotspur",
+    "round": "32",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-17",
+    "kickoffUtc": "2027-04-17T14:00:00Z",
     "home": "Nottingham Forest",
     "away": "Liverpool",
     "round": "32",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-24",
+    "kickoffUtc": "2027-04-24T14:00:00Z",
+    "home": "Aston Villa",
+    "away": "Coventry City",
+    "round": "33",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-24",
+    "kickoffUtc": "2027-04-24T14:00:00Z",
+    "home": "Bournemouth",
+    "away": "Arsenal",
+    "round": "33",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-24",
+    "kickoffUtc": "2027-04-24T14:00:00Z",
+    "home": "Brentford",
+    "away": "Fulham",
+    "round": "33",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-24",
+    "kickoffUtc": "2027-04-24T14:00:00Z",
+    "home": "Chelsea",
+    "away": "Manchester City",
+    "round": "33",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-24",
+    "kickoffUtc": "2027-04-24T14:00:00Z",
+    "home": "Everton",
+    "away": "Brighton and Hove Albion",
+    "round": "33",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-04-24",
+    "kickoffUtc": "2027-04-24T14:00:00Z",
+    "home": "Leeds United",
+    "away": "Liverpool",
+    "round": "33",
     "isFinal": false,
     "isKnockout": false
   },
@@ -3023,18 +3283,8 @@
     "competition": "PL",
     "date": "2027-04-24",
     "kickoffUtc": "2027-04-24T14:00:00Z",
-    "home": "Bournemouth",
-    "away": "Arsenal",
-    "round": "33",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-24",
-    "kickoffUtc": "2027-04-24T14:00:00Z",
-    "home": "Everton",
-    "away": "Brighton and Hove Albion",
+    "home": "Nottingham Forest",
+    "away": "Sunderland",
     "round": "33",
     "isFinal": false,
     "isKnockout": false
@@ -3051,90 +3301,10 @@
   },
   {
     "competition": "PL",
-    "date": "2027-04-24",
-    "kickoffUtc": "2027-04-24T14:00:00Z",
-    "home": "Chelsea",
-    "away": "Manchester City",
-    "round": "33",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-24",
-    "kickoffUtc": "2027-04-24T14:00:00Z",
-    "home": "Brentford",
-    "away": "Fulham",
-    "round": "33",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-24",
-    "kickoffUtc": "2027-04-24T14:00:00Z",
-    "home": "Leeds United",
-    "away": "Liverpool",
-    "round": "33",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-24",
-    "kickoffUtc": "2027-04-24T14:00:00Z",
-    "home": "Nottingham Forest",
-    "away": "Sunderland",
-    "round": "33",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-04-24",
-    "kickoffUtc": "2027-04-24T14:00:00Z",
-    "home": "Aston Villa",
-    "away": "Coventry City",
-    "round": "33",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-01",
-    "kickoffUtc": "2027-05-01T14:00:00Z",
-    "home": "Fulham",
-    "away": "Everton",
-    "round": "34",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-01",
-    "kickoffUtc": "2027-05-01T14:00:00Z",
-    "home": "Liverpool",
-    "away": "Chelsea",
-    "round": "34",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
     "date": "2027-05-01",
     "kickoffUtc": "2027-05-01T14:00:00Z",
     "home": "Arsenal",
     "away": "Tottenham Hotspur",
-    "round": "34",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-01",
-    "kickoffUtc": "2027-05-01T14:00:00Z",
-    "home": "Manchester City",
-    "away": "Brentford",
     "round": "34",
     "isFinal": false,
     "isKnockout": false
@@ -3153,6 +3323,16 @@
     "competition": "PL",
     "date": "2027-05-01",
     "kickoffUtc": "2027-05-01T14:00:00Z",
+    "home": "Coventry City",
+    "away": "Manchester United",
+    "round": "34",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-01",
+    "kickoffUtc": "2027-05-01T14:00:00Z",
     "home": "Crystal Palace",
     "away": "Aston Villa",
     "round": "34",
@@ -3163,8 +3343,8 @@
     "competition": "PL",
     "date": "2027-05-01",
     "kickoffUtc": "2027-05-01T14:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Leeds United",
+    "home": "Fulham",
+    "away": "Everton",
     "round": "34",
     "isFinal": false,
     "isKnockout": false
@@ -3183,8 +3363,8 @@
     "competition": "PL",
     "date": "2027-05-01",
     "kickoffUtc": "2027-05-01T14:00:00Z",
-    "home": "Sunderland",
-    "away": "Newcastle United",
+    "home": "Ipswich Town",
+    "away": "Leeds United",
     "round": "34",
     "isFinal": false,
     "isKnockout": false
@@ -3193,29 +3373,129 @@
     "competition": "PL",
     "date": "2027-05-01",
     "kickoffUtc": "2027-05-01T14:00:00Z",
-    "home": "Coventry City",
-    "away": "Manchester United",
+    "home": "Liverpool",
+    "away": "Chelsea",
     "round": "34",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2027-05-15",
-    "kickoffUtc": "2027-05-15T14:00:00Z",
-    "home": "Manchester United",
-    "away": "Leeds United",
-    "round": "36",
+    "date": "2027-05-01",
+    "kickoffUtc": "2027-05-01T14:00:00Z",
+    "home": "Manchester City",
+    "away": "Brentford",
+    "round": "34",
     "isFinal": false,
     "isKnockout": false
   },
   {
     "competition": "PL",
-    "date": "2027-05-15",
-    "kickoffUtc": "2027-05-15T14:00:00Z",
-    "home": "Liverpool",
-    "away": "Brentford",
-    "round": "36",
+    "date": "2027-05-01",
+    "kickoffUtc": "2027-05-01T14:00:00Z",
+    "home": "Sunderland",
+    "away": "Newcastle United",
+    "round": "34",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Bournemouth",
+    "away": "Manchester United",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Brentford",
+    "away": "Aston Villa",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Brighton and Hove Albion",
+    "away": "Sunderland",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Everton",
+    "away": "Hull City",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Fulham",
+    "away": "Ipswich Town",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Leeds United",
+    "away": "Arsenal",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Manchester City",
+    "away": "Liverpool",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Newcastle United",
+    "away": "Coventry City",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Nottingham Forest",
+    "away": "Crystal Palace",
+    "round": "35",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-08",
+    "kickoffUtc": "2027-05-08T14:00:00Z",
+    "home": "Tottenham Hotspur",
+    "away": "Chelsea",
+    "round": "35",
     "isFinal": false,
     "isKnockout": false
   },
@@ -3225,46 +3505,6 @@
     "kickoffUtc": "2027-05-15T14:00:00Z",
     "home": "Arsenal",
     "away": "Nottingham Forest",
-    "round": "36",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-15",
-    "kickoffUtc": "2027-05-15T14:00:00Z",
-    "home": "Chelsea",
-    "away": "Everton",
-    "round": "36",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-15",
-    "kickoffUtc": "2027-05-15T14:00:00Z",
-    "home": "Crystal Palace",
-    "away": "Brighton and Hove Albion",
-    "round": "36",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-15",
-    "kickoffUtc": "2027-05-15T14:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Manchester City",
-    "round": "36",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-15",
-    "kickoffUtc": "2027-05-15T14:00:00Z",
-    "home": "Hull City",
-    "away": "Fulham",
     "round": "36",
     "isFinal": false,
     "isKnockout": false
@@ -3283,8 +3523,8 @@
     "competition": "PL",
     "date": "2027-05-15",
     "kickoffUtc": "2027-05-15T14:00:00Z",
-    "home": "Sunderland",
-    "away": "Bournemouth",
+    "home": "Chelsea",
+    "away": "Everton",
     "round": "36",
     "isFinal": false,
     "isKnockout": false
@@ -3296,6 +3536,136 @@
     "home": "Coventry City",
     "away": "Tottenham Hotspur",
     "round": "36",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-15",
+    "kickoffUtc": "2027-05-15T14:00:00Z",
+    "home": "Crystal Palace",
+    "away": "Brighton and Hove Albion",
+    "round": "36",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-15",
+    "kickoffUtc": "2027-05-15T14:00:00Z",
+    "home": "Hull City",
+    "away": "Fulham",
+    "round": "36",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-15",
+    "kickoffUtc": "2027-05-15T14:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Manchester City",
+    "round": "36",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-15",
+    "kickoffUtc": "2027-05-15T14:00:00Z",
+    "home": "Liverpool",
+    "away": "Brentford",
+    "round": "36",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-15",
+    "kickoffUtc": "2027-05-15T14:00:00Z",
+    "home": "Manchester United",
+    "away": "Leeds United",
+    "round": "36",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-15",
+    "kickoffUtc": "2027-05-15T14:00:00Z",
+    "home": "Sunderland",
+    "away": "Bournemouth",
+    "round": "36",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-23",
+    "kickoffUtc": "2027-05-23T14:00:00Z",
+    "home": "Bournemouth",
+    "away": "Chelsea",
+    "round": "37",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-23",
+    "kickoffUtc": "2027-05-23T14:00:00Z",
+    "home": "Brentford",
+    "away": "Hull City",
+    "round": "37",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-23",
+    "kickoffUtc": "2027-05-23T14:00:00Z",
+    "home": "Brighton and Hove Albion",
+    "away": "Liverpool",
+    "round": "37",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-23",
+    "kickoffUtc": "2027-05-23T14:00:00Z",
+    "home": "Everton",
+    "away": "Arsenal",
+    "round": "37",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-23",
+    "kickoffUtc": "2027-05-23T14:00:00Z",
+    "home": "Fulham",
+    "away": "Coventry City",
+    "round": "37",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-23",
+    "kickoffUtc": "2027-05-23T14:00:00Z",
+    "home": "Leeds United",
+    "away": "Sunderland",
+    "round": "37",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-23",
+    "kickoffUtc": "2027-05-23T14:00:00Z",
+    "home": "Manchester City",
+    "away": "Aston Villa",
+    "round": "37",
     "isFinal": false,
     "isKnockout": false
   },
@@ -3313,28 +3683,8 @@
     "competition": "PL",
     "date": "2027-05-23",
     "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Bournemouth",
-    "away": "Chelsea",
-    "round": "37",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-23",
-    "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Fulham",
-    "away": "Coventry City",
-    "round": "37",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-23",
-    "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Everton",
-    "away": "Arsenal",
+    "home": "Nottingham Forest",
+    "away": "Ipswich Town",
     "round": "37",
     "isFinal": false,
     "isKnockout": false
@@ -3351,120 +3701,10 @@
   },
   {
     "competition": "PL",
-    "date": "2027-05-23",
-    "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Manchester City",
-    "away": "Aston Villa",
-    "round": "37",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-23",
-    "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Brighton and Hove Albion",
-    "away": "Liverpool",
-    "round": "37",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-23",
-    "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Brentford",
-    "away": "Hull City",
-    "round": "37",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-23",
-    "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Leeds United",
-    "away": "Sunderland",
-    "round": "37",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-23",
-    "kickoffUtc": "2027-05-23T14:00:00Z",
-    "home": "Nottingham Forest",
-    "away": "Ipswich Town",
-    "round": "37",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-30",
-    "kickoffUtc": "2027-05-30T15:00:00Z",
-    "home": "Manchester United",
-    "away": "Fulham",
-    "round": "38",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-30",
-    "kickoffUtc": "2027-05-30T15:00:00Z",
-    "home": "Liverpool",
-    "away": "Bournemouth",
-    "round": "38",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
     "date": "2027-05-30",
     "kickoffUtc": "2027-05-30T15:00:00Z",
     "home": "Arsenal",
     "away": "Brighton and Hove Albion",
-    "round": "38",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-30",
-    "kickoffUtc": "2027-05-30T15:00:00Z",
-    "home": "Chelsea",
-    "away": "Brentford",
-    "round": "38",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-30",
-    "kickoffUtc": "2027-05-30T15:00:00Z",
-    "home": "Crystal Palace",
-    "away": "Leeds United",
-    "round": "38",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-30",
-    "kickoffUtc": "2027-05-30T15:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Everton",
-    "round": "38",
-    "isFinal": false,
-    "isKnockout": false
-  },
-  {
-    "competition": "PL",
-    "date": "2027-05-30",
-    "kickoffUtc": "2027-05-30T15:00:00Z",
-    "home": "Hull City",
-    "away": "Newcastle United",
     "round": "38",
     "isFinal": false,
     "isKnockout": false
@@ -3483,8 +3723,8 @@
     "competition": "PL",
     "date": "2027-05-30",
     "kickoffUtc": "2027-05-30T15:00:00Z",
-    "home": "Sunderland",
-    "away": "Manchester City",
+    "home": "Chelsea",
+    "away": "Brentford",
     "round": "38",
     "isFinal": false,
     "isKnockout": false
@@ -3495,6 +3735,66 @@
     "kickoffUtc": "2027-05-30T15:00:00Z",
     "home": "Coventry City",
     "away": "Nottingham Forest",
+    "round": "38",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-30",
+    "kickoffUtc": "2027-05-30T15:00:00Z",
+    "home": "Crystal Palace",
+    "away": "Leeds United",
+    "round": "38",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-30",
+    "kickoffUtc": "2027-05-30T15:00:00Z",
+    "home": "Hull City",
+    "away": "Newcastle United",
+    "round": "38",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-30",
+    "kickoffUtc": "2027-05-30T15:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Everton",
+    "round": "38",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-30",
+    "kickoffUtc": "2027-05-30T15:00:00Z",
+    "home": "Liverpool",
+    "away": "Bournemouth",
+    "round": "38",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-30",
+    "kickoffUtc": "2027-05-30T15:00:00Z",
+    "home": "Manchester United",
+    "away": "Fulham",
+    "round": "38",
+    "isFinal": false,
+    "isKnockout": false
+  },
+  {
+    "competition": "PL",
+    "date": "2027-05-30",
+    "kickoffUtc": "2027-05-30T15:00:00Z",
+    "home": "Sunderland",
+    "away": "Manchester City",
     "round": "38",
     "isFinal": false,
     "isKnockout": false

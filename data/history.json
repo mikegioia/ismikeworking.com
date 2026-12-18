@@ -3166,17 +3166,17 @@
     },
     "2026-12-18": {
       "verdict": {
-        "text": "NO WAY",
-        "level": 6
+        "text": "No",
+        "level": 4
       },
-      "score": -80,
-      "headline": "Mike is at school molding young minds.",
+      "score": -40,
+      "headline": "Mike is at school hiding in the STEM lab.",
       "signals": [
         {
           "id": "teaching",
           "label": "Teaching",
-          "contribution": -80,
-          "reason": "Mike is at school molding young minds."
+          "contribution": -40,
+          "reason": "Mike is at school hiding in the STEM lab."
         }
       ]
     }
