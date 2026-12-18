@@ -41,9 +41,9 @@ interface RawEvent {
 }
 
 /**
- * Round codes to page through per competition. The free-tier API caps
- * eventsseason.php at 15 events, but eventsround.php returns full rounds,
- * so a per-round sweep recovers the whole season.
+ * Round codes that make up a season, per competition. The free-tier API
+ * caps eventsseason.php at 15 events, but eventsround.php returns full
+ * rounds, so the season is assembled round by round.
  *
  * PL plays a plain 38-round season. CL/EL use TheSportsDB's special codes
  * on top of the league-phase rounds: 100/125/150/160/180/200 for the
@@ -119,18 +119,128 @@ export function normalizeTeamEvents(events: unknown[]): Fixture[] {
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
-/** Free-tier rate limit is roughly 30 requests/minute; on 429, wait out the window once. */
-const RATE_LIMIT_BACKOFF_MS = 65_000;
+export type LeagueCode = keyof typeof LEAGUE_IDS;
+
+export interface RoundRef {
+  competition: LeagueCode;
+  round: string;
+}
+
+/** Bookkeeping for the incremental sweep, persisted as data/fetch-state.json. */
+export interface FetchState {
+  season: string;
+  /** roundKey -> NY date of the last successful fetch of that round. */
+  fetched: Record<string, string>;
+}
+
+export const roundKey = (competition: string, round: string) => `${competition}:${round}`;
+
+/**
+ * Total TheSportsDB requests one run may make. Measured on the free key:
+ * the 11th request inside a short window gets a 429 and a 120-second block,
+ * so a run has to stay in single digits to never be throttled.
+ */
+export const DEFAULT_MAX_REQUESTS = 8;
+
+/** A round counts as in play when a cached fixture falls in [today - 1, today + 7]. */
+const IN_PLAY_DAYS_BACK = 1;
+const IN_PLAY_DAYS_AHEAD = 7;
+
+function shiftDate(date: string, days: number): string {
+  return new Date(Date.parse(`${date}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+}
+
+/**
+ * Chooses which rounds to request this run, at most `budget` of them.
+ *
+ * Only today's fixtures reach the site, so a full-season sweep every day is
+ * wasted work. Rounds in play around today come first (nearest date first),
+ * so kickoff changes and postponements land the same day. What is left of
+ * the budget goes to the rounds fetched longest ago, never-fetched first,
+ * which walks the rest of the season over a couple of weeks and picks up
+ * rescheduled games and newly drawn knockout rounds.
+ */
+export function planRounds(input: {
+  competitions: LeagueCode[];
+  cached: Fixture[];
+  fetched: Record<string, string>;
+  today: string;
+  budget: number;
+}): RoundRef[] {
+  const { competitions, cached, fetched, today, budget } = input;
+  const from = shiftDate(today, -IN_PLAY_DAYS_BACK);
+  const to = shiftDate(today, IN_PLAY_DAYS_AHEAD);
+
+  const isCached = new Set<string>();
+  const inPlayDate = new Map<string, string>();
+  for (const f of cached) {
+    const key = roundKey(f.competition, f.round);
+    isCached.add(key);
+    if (f.date < from || f.date > to) continue;
+    const nearest = inPlayDate.get(key);
+    if (!nearest || f.date < nearest) inPlayDate.set(key, f.date);
+  }
+
+  const inPlay: RoundRef[] = [];
+  const rest: RoundRef[] = [];
+  for (const competition of competitions) {
+    for (const round of roundCodes(competition)) {
+      const ref = { competition, round };
+      (inPlayDate.has(roundKey(competition, round)) ? inPlay : rest).push(ref);
+    }
+  }
+
+  const key = (r: RoundRef) => roundKey(r.competition, r.round);
+  inPlay.sort((a, b) => inPlayDate.get(key(a))!.localeCompare(inPlayDate.get(key(b))!));
+  // Array.prototype.sort is stable, so ties keep competition and round order.
+  rest.sort(
+    (a, b) =>
+      (fetched[key(a)] ?? '').localeCompare(fetched[key(b)] ?? '') ||
+      Number(isCached.has(key(a))) - Number(isCached.has(key(b)))
+  );
+
+  return [...inPlay, ...rest].slice(0, Math.max(0, budget));
+}
+
+/**
+ * Folds freshly fetched rounds into one competition's cached fixtures. A
+ * round that came back with fixtures replaces the cached copy wholesale, so
+ * a moved game does not linger on its old date. A round that came back empty
+ * leaves the cache alone. Sorted so the data file diffs stay small.
+ */
+export function mergeRounds(cached: Fixture[], rounds: Map<string, Fixture[]>): Fixture[] {
+  const replaced = new Set<string>();
+  const fresh: Fixture[] = [];
+  for (const [round, fixtures] of rounds) {
+    if (fixtures.length === 0) continue;
+    replaced.add(round);
+    fresh.push(...fixtures);
+  }
+  const freshMatchups = new Set(fresh.map((f) => `${f.date}|${f.home}|${f.away}`));
+  const kept = cached.filter(
+    (f) => !replaced.has(f.round) && !freshMatchups.has(`${f.date}|${f.home}|${f.away}`)
+  );
+  const sortKey = (f: Fixture) => `${f.date}|${f.kickoffUtc ?? ''}|${f.home}|${f.away}`;
+  return [...kept, ...fresh].sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+}
+
+class RateLimitedError extends Error {}
+
+/** How long to sit out a 429: the server's Retry-After, else its observed 120s block. */
+function retryAfterMs(res: Response): number {
+  const header = res.headers.get('retry-after');
+  const seconds = header === null ? NaN : Number(header);
+  return (Number.isFinite(seconds) && seconds >= 0 ? Math.min(seconds, 180) : 120) * 1000;
+}
 
 async function getEvents(url: string): Promise<RawEvent[]> {
-  const res = await fetch(url);
+  let res = await fetch(url);
   if (res.status === 429) {
-    console.warn(`WARN: rate limited, backing off ${RATE_LIMIT_BACKOFF_MS / 1000}s`);
-    await sleep(RATE_LIMIT_BACKOFF_MS);
-    const retry = await fetch(url);
-    if (!retry.ok) throw new Error(`HTTP ${retry.status}`);
-    const body = (await retry.json()) as { events?: unknown[] | null };
-    return (body.events ?? []) as RawEvent[];
+    const waitMs = retryAfterMs(res);
+    console.warn(`WARN: rate limited, backing off ${Math.round(waitMs / 1000)}s`);
+    await sleep(waitMs);
+    res = await fetch(url);
+    if (res.status === 429) throw new RateLimitedError('still rate limited after backing off');
   }
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const body = (await res.json()) as { events?: unknown[] | null };
@@ -138,49 +248,35 @@ async function getEvents(url: string): Promise<RawEvent[]> {
 }
 
 /**
- * Fetches a full season by paging eventsround.php per round, with one
- * eventsseason.php call merged in as a backstop, deduped by event id.
- * Individual round failures are logged and skipped; throws only when the
- * whole sweep produced nothing, so the caller keeps its existing data file.
+ * Requests each planned round from eventsround.php (the free tier caps the
+ * season and day endpoints at a handful of events, but returns full rounds).
+ * The result holds an entry per round that answered, keyed by roundKey; an
+ * empty array means the round has no fixtures yet. A failed round is logged
+ * and left out, so the caller keeps its cached copy. If the API is still
+ * rate limiting after one backoff, the rest of the plan waits for the next run.
  */
-export async function fetchFixtures(
-  competition: keyof typeof LEAGUE_IDS,
-  season: string
-): Promise<Fixture[]> {
+export async function fetchRounds(plan: RoundRef[], season: string): Promise<Map<string, Fixture[]>> {
   const key = process.env.THESPORTSDB_KEY ?? '123';
   const delayMs = Number(process.env.FETCH_DELAY_MS ?? 2500);
   const base = `https://www.thesportsdb.com/api/v1/json/${key}`;
-  const leagueId = LEAGUE_IDS[competition];
+  const results = new Map<string, Fixture[]>();
 
-  const urls = [
-    ...roundCodes(competition).map(
-      (r) => `${base}/eventsround.php?id=${leagueId}&r=${r}&s=${season}`
-    ),
-    `${base}/eventsseason.php?id=${leagueId}&s=${season}`,
-  ];
-
-  const raw: RawEvent[] = [];
-  let failures = 0;
-
-  for (const url of urls) {
+  for (const [i, { competition, round }] of plan.entries()) {
+    if (i > 0) await sleep(delayMs);
+    const url = `${base}/eventsround.php?id=${LEAGUE_IDS[competition]}&r=${round}&s=${season}`;
     try {
-      raw.push(...(await getEvents(url)));
+      const events = dedupeEvents(await getEvents(url));
+      results.set(roundKey(competition, round), normalizeEvents(events, competition));
     } catch (err) {
-      failures += 1;
-      console.warn(`WARN: TheSportsDB ${competition} ${season} request failed (${err})`);
+      if (err instanceof RateLimitedError) {
+        console.warn(`WARN: TheSportsDB ${err.message}; leaving ${plan.length - i} rounds for the next run`);
+        break;
+      }
+      console.warn(`WARN: TheSportsDB ${competition} round ${round} request failed (${err})`);
     }
-    await sleep(delayMs);
   }
 
-  const fixtures = normalizeEvents(dedupeEvents(raw), competition);
-
-  if (fixtures.length === 0) {
-    throw new Error(
-      `TheSportsDB ${competition} ${season}: no fixtures returned (${failures} failed requests)`
-    );
-  }
-
-  return fixtures;
+  return results;
 }
 
 /**

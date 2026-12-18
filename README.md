@@ -27,20 +27,38 @@ calendar into one of: **Yes.** · **Probably** · **Hmm… maybe?** · **No** ·
 | `npm run compile` | Build `data/daybrief.json` (add `-- --date YYYY-MM-DD` to time-travel) |
 | `npm run build` | Compile + prerender the site into `web/` |
 
-**TheSportsDB key:** The free key (`123`) caps `eventsseason` responses at 15
-events, so the fetcher pages `eventsround.php` per round instead and merges the
-season endpoint in as a backstop — full-season data on the free tier. The sweep
-paces itself under the ~30 req/min rate limit (~62 calls, about 3 minutes; tune
-with `FETCH_DELAY_MS`, default 2500) and backs off once on HTTP 429. A premium
-key via the `THESPORTSDB_KEY` environment variable also works and can be paced
-faster.
+**TheSportsDB key:** The free key (`123`) caps the season, day and
+next-events endpoints at a handful of events, but `eventsround.php` returns
+full rounds, so the season is assembled round by round. The free tier also
+blocks a client for 120 seconds once it makes more than 10 requests in a short
+window, so each run makes at most 8 requests (`FETCH_MAX_REQUESTS`), spaced
+2.5 seconds apart (`FETCH_DELAY_MS`), and finishes in about 20 seconds. A
+premium key via the `THESPORTSDB_KEY` environment variable also works and can
+take a bigger budget.
 
-**What gets fetched:** the full Premier League and Champions League seasons,
-plus Liverpool's upcoming fixtures across ALL competitions (`eventsnext` team
-feed — catches cup ties and friendlies the league feeds miss; deduped against
-them at compile time). The Europa League is toggled off for 2026-27 since
-Liverpool aren't in it — re-enable by restoring its lines in
-`src/build/fetch.ts` and `src/build/compile.ts`.
+**What gets fetched:** only today's fixtures reach the site, so the fetcher
+refreshes a few rounds per run and merges them into the fixture files already
+in `data/`:
+
+1. Liverpool's upcoming fixtures across ALL competitions (`eventsnext` team
+   feed — catches cup ties and friendlies the league feeds miss; deduped
+   against them at compile time).
+2. Every Premier League and Champions League round with a game between
+   yesterday and a week out, so kickoff changes and postponements land the
+   same day.
+3. With what is left of the budget, the rounds fetched longest ago. This
+   walks the whole season roughly every two weeks and picks up rescheduled
+   games and newly drawn knockout rounds.
+
+`data/fetch-state.json` records when each round was last fetched. A round
+that fails keeps its cached fixtures and goes to the front of the next run.
+A new season, or an empty `data/`, fills in over about nine daily runs; to
+fill it in one go, run `FETCH_MAX_REQUESTS=60 npm run fetch` and expect it to
+sit out several two-minute blocks.
+
+The Europa League is toggled off for 2026-27 since Liverpool aren't in it —
+re-enable by adding `'EL'` to `LEAGUES` in `src/build/fetch.ts` and restoring
+its line in `src/build/compile.ts`.
 
 ## Tuning the rules
 
