@@ -85,6 +85,12 @@ describe('buildBrief', () => {
     expect(brief('2027-01-04').schoolDay).toBe(true);
   });
 
+  it('MLK Day 2027 is a day off, with school on either side', () => {
+    expect(brief('2027-01-15').schoolDay).toBe(true); // Friday before
+    expect(brief('2027-01-18').schoolDay).toBe(false); // Monday, MLK Day
+    expect(brief('2027-01-19').schoolDay).toBe(true);
+  });
+
   it('attaches personal holidays', () => {
     expect(brief('2026-08-20').personal?.title).toBe("Mike's Birthday");
     expect(brief('2026-10-03').personal).toBeNull();
