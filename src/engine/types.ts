@@ -33,6 +33,7 @@ export interface DayBrief {
   dayEndMs: number;
   inSchoolTerm: boolean; // date falls inside a school term, vacations excluded
   schoolDay: boolean;    // teaching day: weekday && inSchoolTerm && !liturgical day off
+  earlyDismissalMs: number | null; // half day: when school lets out; null on a full or non-school day
   matches: Match[];
   weather: WeatherDay | null;
   liturgical: LiturgicalDay | null;

@@ -37,7 +37,7 @@ export const schoolRule: Rule = (brief) => {
       label: 'Teaching',
       weight: -40,
       confidence: 1,
-      window: { startMs: at(7.5), endMs: at(15.5) },
+      window: { startMs: at(7.5), endMs: brief.earlyDismissalMs ?? at(15.5) },
       reason: schoolReason(brief.dayStartMs),
     },
   ];

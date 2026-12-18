@@ -4,10 +4,11 @@ import { HOUR_MS } from '../../lib/time';
 export const weatherRule: Rule = (brief) => {
   const w = brief.weather;
   const isWeekend = brief.weekday >= 6;
-  if (!w || (!isWeekend && brief.schoolDay)) return [];
+  // A full school day ignores the weather; a half day cares once school lets out.
+  if (!w || (!isWeekend && brief.schoolDay && brief.earlyDismissalMs == null)) return [];
 
   const window = {
-    startMs: brief.dayStartMs + 9 * HOUR_MS,
+    startMs: Math.max(brief.dayStartMs + 9 * HOUR_MS, brief.earlyDismissalMs ?? 0),
     endMs: brief.dayStartMs + 19 * HOUR_MS,
   };
 

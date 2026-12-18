@@ -40,6 +40,18 @@ describe('weatherRule', () => {
     expect(weatherRule(brief)).toHaveLength(0);
   });
 
+  it('fires after an early dismissal, but not while school is still in', () => {
+    const D = '2026-12-23';
+    const brief = makeBrief(D, {
+      inSchoolTerm: true,
+      schoolDay: true,
+      earlyDismissalMs: nyTimeToMs(D, 10, 0),
+      weather: { date: D, highF: 30, precipProb: 10 },
+    });
+    expect(combine(weatherRule(brief), nyTimeToMs(D, 9, 30)).signals).toHaveLength(0);
+    expect(combine(weatherRule(brief), nyTimeToMs(D, 12, 0)).score).toBe(35);
+  });
+
   it('window closes at 7pm', () => {
     const brief = makeBrief(SAT, { weather: { date: SAT, highF: 74, precipProb: 10 } });
     const a = combine(weatherRule(brief), nyTimeToMs(SAT, 20, 0));

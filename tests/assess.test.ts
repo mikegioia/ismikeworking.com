@@ -27,6 +27,15 @@ describe('assess — full-engine scenarios', () => {
     expect(evening.verdict.text).not.toBe('NO WAY');
   });
 
+  it('half day: No while school is in, Yes once it lets out', () => {
+    const D = '2026-12-23'; // Wednesday, out at 10am
+    const brief = makeBrief(D, {
+      inSchoolTerm: true, schoolDay: true, earlyDismissalMs: nyTimeToMs(D, 10, 0),
+    });
+    expect(assess(brief, nyTimeToMs(D, 9, 0)).verdict.text).toBe('No');
+    expect(assess(brief, nyTimeToMs(D, 12, 0)).verdict.text).toBe('Yes.');
+  });
+
   it('holy day on a school-term Tuesday: strong Yes at 11am', () => {
     const D = '2026-12-08'; // Immaculate Conception, a Tuesday
     const brief = makeBrief(D, { inSchoolTerm: true, liturgical: liturgicalDay(D) });

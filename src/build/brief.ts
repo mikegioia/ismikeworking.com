@@ -1,6 +1,11 @@
 import type { DayBrief, Match, WeatherDay } from '../engine/types';
 import type { Fixture } from '../providers/football';
-import { holidayFor, inSchoolTerm, type PersonalCalendar } from '../providers/personal';
+import {
+  earlyDismissalMs,
+  holidayFor,
+  inSchoolTerm,
+  type PersonalCalendar,
+} from '../providers/personal';
 import { liturgicalDay } from '../providers/liturgical';
 import { dayBounds, nyParts, HOUR_MS } from '../lib/time';
 
@@ -39,6 +44,7 @@ export function buildBrief(input: BriefInput): DayBrief {
 
   const liturgical = liturgicalDay(date);
   const term = inSchoolTerm(calendar, date);
+  const schoolDay = weekday <= 5 && term && !liturgical?.dayOff;
 
   return {
     date,
@@ -46,7 +52,8 @@ export function buildBrief(input: BriefInput): DayBrief {
     dayStartMs: startMs,
     dayEndMs: endMs,
     inSchoolTerm: term,
-    schoolDay: weekday <= 5 && term && !liturgical?.dayOff,
+    schoolDay,
+    earlyDismissalMs: schoolDay ? earlyDismissalMs(calendar, date) : null,
     matches,
     weather: forecast.find((w) => w.date === date) ?? null,
     liturgical,

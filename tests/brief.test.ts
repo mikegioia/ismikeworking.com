@@ -69,6 +69,22 @@ describe('buildBrief', () => {
     expect(b.liturgical?.dayOff).toBe(true);
   });
 
+  it('a half day is still a school day and carries its dismissal time', () => {
+    const b = brief('2026-12-23'); // Wednesday, out at 10am
+    expect(b.schoolDay).toBe(true);
+    expect(b.earlyDismissalMs).toBe(nyTimeToMs('2026-12-23', 10, 0));
+  });
+
+  it('an ordinary school day has no early dismissal', () => {
+    expect(brief('2026-12-22').earlyDismissalMs).toBeNull();
+  });
+
+  it('Christmas break weekdays are not school days, and school is back on January 4', () => {
+    expect(brief('2026-12-24').schoolDay).toBe(false);
+    expect(brief('2026-12-30').schoolDay).toBe(false);
+    expect(brief('2027-01-04').schoolDay).toBe(true);
+  });
+
   it('attaches personal holidays', () => {
     expect(brief('2026-08-20').personal?.title).toBe("Mike's Birthday");
     expect(brief('2026-10-03').personal).toBeNull();

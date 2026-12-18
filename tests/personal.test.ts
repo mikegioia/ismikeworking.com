@@ -1,6 +1,11 @@
 import { describe, it, expect } from 'vitest';
 import cal from '../calendar/personal.json';
-import { holidayFor, inSchoolTerm, type PersonalCalendar } from '../src/providers/personal';
+import {
+  earlyDismissalMs,
+  holidayFor,
+  inSchoolTerm,
+  type PersonalCalendar,
+} from '../src/providers/personal';
 import { personalRule } from '../src/engine/rules/personal';
 import { combine } from '../src/engine/combine';
 import { nyTimeToMs } from '../src/lib/time';
@@ -24,6 +29,32 @@ describe('personal provider', () => {
     expect(inSchoolTerm(calendar, '2025-12-26')).toBe(false); // Christmas break
     expect(inSchoolTerm(calendar, '2026-07-15')).toBe(false); // summer
     expect(inSchoolTerm(calendar, '2026-06-12')).toBe(true);  // inclusive end
+  });
+
+  it('Christmas break 2026 runs from December 24 until school resumes on January 4', () => {
+    expect(inSchoolTerm(calendar, '2026-12-23')).toBe(true); // half day, still a school day
+    expect(inSchoolTerm(calendar, '2026-12-24')).toBe(false);
+    expect(inSchoolTerm(calendar, '2026-12-31')).toBe(false);
+    expect(inSchoolTerm(calendar, '2027-01-03')).toBe(false);
+    expect(inSchoolTerm(calendar, '2027-01-04')).toBe(true);
+  });
+
+  it('knows the early dismissal on December 23, 2026 is at 10am New York time', () => {
+    expect(earlyDismissalMs(calendar, '2026-12-23')).toBe(nyTimeToMs('2026-12-23', 10, 0));
+  });
+
+  it('has no early dismissal on an ordinary day', () => {
+    expect(earlyDismissalMs(calendar, '2026-12-22')).toBeNull();
+  });
+
+  it('reads a dismissal time with minutes', () => {
+    const cal2: PersonalCalendar = { ...calendar, earlyDismissals: { '2027-03-05': '11:30' } };
+    expect(earlyDismissalMs(cal2, '2027-03-05')).toBe(nyTimeToMs('2027-03-05', 11, 30));
+  });
+
+  it('tolerates a calendar with no early dismissals listed', () => {
+    const { earlyDismissals: _omit, ...bare } = calendar;
+    expect(earlyDismissalMs(bare, '2026-12-23')).toBeNull();
   });
 });
 

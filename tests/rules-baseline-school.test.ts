@@ -50,6 +50,48 @@ describe('baselineRule', () => {
   });
 });
 
+describe('early dismissal', () => {
+  const D = '2026-12-23'; // Wednesday, out at 10am
+  const brief = makeBrief(D, {
+    inSchoolTerm: true,
+    schoolDay: true,
+    earlyDismissalMs: nyTimeToMs(D, 10, 0),
+  });
+
+  it('teaching still counts before dismissal', () => {
+    const a = combine(schoolRule(brief), nyTimeToMs(D, 9, 30));
+    expect(a.signals.map((s) => s.id)).toEqual(['teaching']);
+  });
+
+  it('teaching stops at dismissal', () => {
+    expect(combine(schoolRule(brief), nyTimeToMs(D, 10, 0)).signals).toHaveLength(0);
+  });
+
+  it('the rest of the day is a project day, same weight as a day off', () => {
+    const a = combine(baselineRule(brief), nyTimeToMs(D, 12, 0));
+    expect(a.signals.map((s) => s.id)).toEqual(['no-school-project-day', 'weekday']);
+    expect(a.score).toBe(55);
+  });
+
+  it('the project day says school let out early', () => {
+    const projectDay = baselineRule(brief).find((s) => s.id === 'no-school-project-day')!;
+    expect(projectDay.label).toBe('Early dismissal');
+    expect(projectDay.reason).toBe('School let out early — the rest of the day is a project day at the desk.');
+  });
+
+  it('the project day does not start before dismissal', () => {
+    expect(combine(baselineRule(brief), nyTimeToMs(D, 9, 30)).signals).toHaveLength(0);
+  });
+
+  it('a dismissal before 9am still starts the project day at 9am', () => {
+    const early = makeBrief(D, {
+      inSchoolTerm: true, schoolDay: true, earlyDismissalMs: nyTimeToMs(D, 8, 0),
+    });
+    expect(combine(baselineRule(early), nyTimeToMs(D, 8, 30)).signals).toHaveLength(0);
+    expect(combine(baselineRule(early), nyTimeToMs(D, 9, 0)).score).toBe(55);
+  });
+});
+
 describe('schoolRule', () => {
   const brief = makeBrief('2026-03-10', { inSchoolTerm: true, schoolDay: true }); // a Tuesday
 

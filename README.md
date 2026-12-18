@@ -64,7 +64,8 @@ its line in `src/build/compile.ts`.
 
 - Rule weights and windows: `src/engine/rules/*.ts`
 - Verdict thresholds: `src/engine/verdicts.ts` (`LADDER`)
-- School terms, vacations, birthdays, Irwin days: `calendar/personal.json`
+- School terms, vacations, half days (`earlyDismissals`, date to `HH:MM` dismissal
+  time), birthdays, Irwin days: `calendar/personal.json`
 - Holy days: `src/providers/liturgical.ts`
 
 Adding a rule: write a `Rule` in `src/engine/rules/`, register it in

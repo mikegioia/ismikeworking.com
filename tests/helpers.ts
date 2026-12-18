@@ -10,6 +10,7 @@ export function makeBrief(date: string, over: Partial<DayBrief> = {}): DayBrief 
     dayEndMs: endMs,
     inSchoolTerm: false,
     schoolDay: false,
+    earlyDismissalMs: null,
     matches: [],
     weather: null,
     liturgical: null,
