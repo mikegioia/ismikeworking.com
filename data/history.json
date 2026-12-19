@@ -3179,6 +3179,52 @@
           "reason": "Mike is at school hiding in the STEM lab."
         }
       ]
+    },
+    "2026-12-19": {
+      "verdict": {
+        "text": "NO WAY",
+        "level": 6
+      },
+      "score": -145,
+      "headline": "Liverpool are playing Tottenham Hotspur RIGHT NOW. Put it on!",
+      "signals": [
+        {
+          "id": "weekend-baseline",
+          "label": "Weekend",
+          "contribution": 10,
+          "reason": "It's the weekend — anything can happen."
+        },
+        {
+          "id": "big-team",
+          "label": "Manchester City are playing",
+          "contribution": -25,
+          "reason": "Manchester City v Hull City is on and Mike is watching."
+        },
+        {
+          "id": "lfc-live",
+          "label": "Liverpool are playing",
+          "contribution": -95,
+          "reason": "Liverpool are playing Tottenham Hotspur RIGHT NOW. Put it on!"
+        },
+        {
+          "id": "lfc-today",
+          "label": "Liverpool matchday",
+          "contribution": -60,
+          "reason": "Liverpool play Tottenham Hotspur today — the whole day orbits kickoff."
+        },
+        {
+          "id": "pl-matchday",
+          "label": "Premier League matchday",
+          "contribution": -10,
+          "reason": "It's a Premier League matchday."
+        },
+        {
+          "id": "bad-weather",
+          "label": "Miserable weather",
+          "contribution": 35,
+          "reason": "It's miserable out — perfect coding weather."
+        }
+      ]
     }
   }
 }
