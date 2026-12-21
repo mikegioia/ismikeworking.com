@@ -3259,6 +3259,28 @@
           "reason": "It's miserable out — perfect coding weather."
         }
       ]
+    },
+    "2026-12-21": {
+      "verdict": {
+        "text": "Nope",
+        "level": 5
+      },
+      "score": -50,
+      "headline": "Mike is at school untangling a bin of jumper wires.",
+      "signals": [
+        {
+          "id": "teaching",
+          "label": "Teaching",
+          "contribution": -40,
+          "reason": "Mike is at school untangling a bin of jumper wires."
+        },
+        {
+          "id": "pl-matchday",
+          "label": "Premier League matchday",
+          "contribution": -10,
+          "reason": "It's a Premier League matchday."
+        }
+      ]
     }
   }
 }
