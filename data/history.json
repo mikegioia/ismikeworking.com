@@ -3281,6 +3281,22 @@
           "reason": "It's a Premier League matchday."
         }
       ]
+    },
+    "2026-12-22": {
+      "verdict": {
+        "text": "No",
+        "level": 4
+      },
+      "score": -40,
+      "headline": "Mike is at school rebooting a Chromebook for the fourth time.",
+      "signals": [
+        {
+          "id": "teaching",
+          "label": "Teaching",
+          "contribution": -40,
+          "reason": "Mike is at school rebooting a Chromebook for the fourth time."
+        }
+      ]
     }
   }
 }
