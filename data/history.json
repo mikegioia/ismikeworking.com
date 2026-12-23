@@ -3297,6 +3297,34 @@
           "reason": "Mike is at school rebooting a Chromebook for the fourth time."
         }
       ]
+    },
+    "2026-12-23": {
+      "verdict": {
+        "text": "Yes.",
+        "level": 1
+      },
+      "score": 90,
+      "headline": "School let out early — the rest of the day is a project day at the desk.",
+      "signals": [
+        {
+          "id": "no-school-project-day",
+          "label": "Early dismissal",
+          "contribution": 35,
+          "reason": "School let out early — the rest of the day is a project day at the desk."
+        },
+        {
+          "id": "weekday",
+          "label": "Weekday",
+          "contribution": 20,
+          "reason": "It's a weekday and Mike is on the clock."
+        },
+        {
+          "id": "bad-weather",
+          "label": "Miserable weather",
+          "contribution": 35,
+          "reason": "It's miserable out — perfect coding weather."
+        }
+      ]
     }
   }
 }
